@@ -1,0 +1,2575 @@
+{
+ "/img/about/about-company.webp": {
+  "bytes": 96806,
+  "width": 1200,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/contact-us-side.webp": {
+  "bytes": 106358,
+  "width": 760,
+  "widths": [
+   480
+  ]
+ },
+ "/img/customer-review.webp": {
+  "bytes": 209524,
+  "width": 1254,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/hero-1.webp": {
+  "bytes": 179308,
+  "width": 1672,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/hero-2.webp": {
+  "bytes": 167614,
+  "width": 1672,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/logo-white-web.png": {
+  "bytes": 92088,
+  "width": 480,
+  "widths": [
+   240
+  ]
+ },
+ "/img/machine/automatic-combi-lamination-machine.webp": {
+  "bytes": 183198,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/machine/automatic-eco-solventless-lamination-machine.webp": {
+  "bytes": 171640,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/machine/automatic-free-solventless-lamination-machine.webp": {
+  "bytes": 138472,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/machine/automatic-registered-lamination-machine.webp": {
+  "bytes": 161752,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/machine/automatic-solventless-lamination-machine.webp": {
+  "bytes": 137310,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/machine/combi-lamination-machine.webp": {
+  "bytes": 178582,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/machine/compact-eco-solventless-lamination-machine.webp": {
+  "bytes": 168238,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/machine/eco-solvent-free-lamination-machine.webp": {
+  "bytes": 165830,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/machine/eco-solventless-lamination-machine.webp": {
+  "bytes": 171926,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/machine/gutkha-paper-lamination-machine.webp": {
+  "bytes": 176566,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/machine/high-speed-combi-lamination-machine.webp": {
+  "bytes": 168794,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/machine/high-speed-registered-lamination-machine.webp": {
+  "bytes": 175570,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/machine/industrial-registered-lamination-machine.webp": {
+  "bytes": 154734,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/machine/mohindra-combi-lamination-machine.webp": {
+  "bytes": 113534,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/machine/mohindra-eco-solventless-lamination-machine.webp": {
+  "bytes": 170132,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/machine/mohindra-registered-lamination-machine.webp": {
+  "bytes": 160332,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/machine/mohindra-solvent-free-lamination-machine.webp": {
+  "bytes": 137580,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/machine/mohindra-solventless-lamination-machine.webp": {
+  "bytes": 169588,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/machine/pan-masala-paper-lamination-machine.webp": {
+  "bytes": 112192,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/machine/registered-lamination-machine.webp": {
+  "bytes": 161840,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/machine/solvent-based-and-solventless-combi-lamination-machine.webp": {
+  "bytes": 148754,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/machine/solvent-based-combi-lamination-machine.webp": {
+  "bytes": 151890,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/machine/solvent-free-lamination-machine.webp": {
+  "bytes": 152988,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/machine/solventless-combi-lamination-machine.webp": {
+  "bytes": 156326,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/range/combi-lamination-machine.webp": {
+  "bytes": 103148,
+  "width": 1000,
+  "widths": [
+   480,
+   720
+  ]
+ },
+ "/img/range/eco-solventless-lamination-machine.webp": {
+  "bytes": 133066,
+  "width": 1000,
+  "widths": [
+   480,
+   720
+  ]
+ },
+ "/img/range/registered-lamination-machine.webp": {
+  "bytes": 103984,
+  "width": 1000,
+  "widths": [
+   480,
+   720
+  ]
+ },
+ "/img/range/solventless-lamination-machine.webp": {
+  "bytes": 98890,
+  "width": 1000,
+  "widths": [
+   480,
+   720
+  ]
+ },
+ "/img/sample-images/automatic-combi-lamination-machine-1.webp": {
+  "bytes": 348024,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/automatic-combi-lamination-machine-10.webp": {
+  "bytes": 360730,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/automatic-combi-lamination-machine-2.webp": {
+  "bytes": 376436,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/automatic-combi-lamination-machine-3.webp": {
+  "bytes": 291156,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/automatic-combi-lamination-machine-4.webp": {
+  "bytes": 348360,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/automatic-combi-lamination-machine-5.webp": {
+  "bytes": 370780,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/automatic-combi-lamination-machine-6.webp": {
+  "bytes": 311058,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/automatic-combi-lamination-machine-7.webp": {
+  "bytes": 380312,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/automatic-combi-lamination-machine-8.webp": {
+  "bytes": 232482,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/automatic-combi-lamination-machine-9.webp": {
+  "bytes": 333682,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/automatic-eco-solventless-lamination-machine-1.webp": {
+  "bytes": 376608,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/automatic-eco-solventless-lamination-machine-10.webp": {
+  "bytes": 219378,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/automatic-eco-solventless-lamination-machine-2.webp": {
+  "bytes": 384362,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/automatic-eco-solventless-lamination-machine-3.webp": {
+  "bytes": 279058,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/automatic-eco-solventless-lamination-machine-4.webp": {
+  "bytes": 262754,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/automatic-eco-solventless-lamination-machine-5.webp": {
+  "bytes": 261296,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/automatic-eco-solventless-lamination-machine-6.webp": {
+  "bytes": 237526,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/automatic-eco-solventless-lamination-machine-7.webp": {
+  "bytes": 349938,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/automatic-eco-solventless-lamination-machine-8.webp": {
+  "bytes": 391184,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/automatic-eco-solventless-lamination-machine-9.webp": {
+  "bytes": 388110,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/automatic-free-solventless-lamination-machine-1.webp": {
+  "bytes": 335282,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/automatic-free-solventless-lamination-machine-10.webp": {
+  "bytes": 360690,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/automatic-free-solventless-lamination-machine-2.webp": {
+  "bytes": 306652,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/automatic-free-solventless-lamination-machine-3.webp": {
+  "bytes": 209296,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/automatic-free-solventless-lamination-machine-4.webp": {
+  "bytes": 329460,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/automatic-free-solventless-lamination-machine-5.webp": {
+  "bytes": 354780,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/automatic-free-solventless-lamination-machine-6.webp": {
+  "bytes": 254738,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/automatic-free-solventless-lamination-machine-7.webp": {
+  "bytes": 361134,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/automatic-free-solventless-lamination-machine-8.webp": {
+  "bytes": 380104,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/automatic-free-solventless-lamination-machine-9.webp": {
+  "bytes": 381430,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/automatic-registered-lamination-machine-1.webp": {
+  "bytes": 229518,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/automatic-registered-lamination-machine-10.webp": {
+  "bytes": 292570,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/automatic-registered-lamination-machine-2.webp": {
+  "bytes": 285060,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/automatic-registered-lamination-machine-3.webp": {
+  "bytes": 330400,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/automatic-registered-lamination-machine-4.webp": {
+  "bytes": 354094,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/automatic-registered-lamination-machine-5.webp": {
+  "bytes": 385272,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/automatic-registered-lamination-machine-6.webp": {
+  "bytes": 321282,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/automatic-registered-lamination-machine-7.webp": {
+  "bytes": 371394,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/automatic-registered-lamination-machine-8.webp": {
+  "bytes": 255024,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/automatic-registered-lamination-machine-9.webp": {
+  "bytes": 377392,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/automatic-solventless-lamination-machine-1.webp": {
+  "bytes": 307184,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/automatic-solventless-lamination-machine-10.webp": {
+  "bytes": 262334,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/automatic-solventless-lamination-machine-2.webp": {
+  "bytes": 379696,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/automatic-solventless-lamination-machine-3.webp": {
+  "bytes": 383730,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/automatic-solventless-lamination-machine-4.webp": {
+  "bytes": 253358,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/automatic-solventless-lamination-machine-5.webp": {
+  "bytes": 356744,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/automatic-solventless-lamination-machine-6.webp": {
+  "bytes": 216158,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/automatic-solventless-lamination-machine-7.webp": {
+  "bytes": 311628,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/automatic-solventless-lamination-machine-8.webp": {
+  "bytes": 208406,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/automatic-solventless-lamination-machine-9.webp": {
+  "bytes": 303354,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/combi-lamination-machine-1.webp": {
+  "bytes": 332170,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/combi-lamination-machine-10.webp": {
+  "bytes": 279694,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/combi-lamination-machine-2.webp": {
+  "bytes": 233306,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/combi-lamination-machine-3.webp": {
+  "bytes": 184400,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/combi-lamination-machine-4.webp": {
+  "bytes": 218106,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/combi-lamination-machine-5.webp": {
+  "bytes": 214420,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/combi-lamination-machine-6.webp": {
+  "bytes": 222284,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/combi-lamination-machine-7.webp": {
+  "bytes": 257528,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/combi-lamination-machine-8.webp": {
+  "bytes": 219306,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/combi-lamination-machine-9.webp": {
+  "bytes": 232374,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/compact-eco-solventless-lamination-machine-1.webp": {
+  "bytes": 338840,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/compact-eco-solventless-lamination-machine-10.webp": {
+  "bytes": 293536,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/compact-eco-solventless-lamination-machine-2.webp": {
+  "bytes": 362744,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/compact-eco-solventless-lamination-machine-3.webp": {
+  "bytes": 302056,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/compact-eco-solventless-lamination-machine-4.webp": {
+  "bytes": 339496,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/compact-eco-solventless-lamination-machine-5.webp": {
+  "bytes": 367146,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/compact-eco-solventless-lamination-machine-6.webp": {
+  "bytes": 264606,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/compact-eco-solventless-lamination-machine-7.webp": {
+  "bytes": 295926,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/compact-eco-solventless-lamination-machine-8.webp": {
+  "bytes": 277678,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/compact-eco-solventless-lamination-machine-9.webp": {
+  "bytes": 235340,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/eco-solvent-free-lamination-machine-1.webp": {
+  "bytes": 349114,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/eco-solvent-free-lamination-machine-10.webp": {
+  "bytes": 280976,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/eco-solvent-free-lamination-machine-2.webp": {
+  "bytes": 398416,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/eco-solvent-free-lamination-machine-3.webp": {
+  "bytes": 351052,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/eco-solvent-free-lamination-machine-4.webp": {
+  "bytes": 341984,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/eco-solvent-free-lamination-machine-5.webp": {
+  "bytes": 283444,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/eco-solvent-free-lamination-machine-6.webp": {
+  "bytes": 335484,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/eco-solvent-free-lamination-machine-7.webp": {
+  "bytes": 360966,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/eco-solvent-free-lamination-machine-8.webp": {
+  "bytes": 207682,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/eco-solvent-free-lamination-machine-9.webp": {
+  "bytes": 378396,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/eco-solventless-lamination-machine-1.webp": {
+  "bytes": 257558,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/eco-solventless-lamination-machine-10.webp": {
+  "bytes": 212382,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/eco-solventless-lamination-machine-2.webp": {
+  "bytes": 385134,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/eco-solventless-lamination-machine-3.webp": {
+  "bytes": 265208,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/eco-solventless-lamination-machine-4.webp": {
+  "bytes": 236460,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/eco-solventless-lamination-machine-5.webp": {
+  "bytes": 246142,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/eco-solventless-lamination-machine-6.webp": {
+  "bytes": 197652,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/eco-solventless-lamination-machine-7.webp": {
+  "bytes": 255802,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/eco-solventless-lamination-machine-8.webp": {
+  "bytes": 242942,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/eco-solventless-lamination-machine-9.webp": {
+  "bytes": 219336,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/gutkha-paper-lamination-machine-1.webp": {
+  "bytes": 196638,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/gutkha-paper-lamination-machine-10.webp": {
+  "bytes": 388770,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/gutkha-paper-lamination-machine-2.webp": {
+  "bytes": 188134,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/gutkha-paper-lamination-machine-3.webp": {
+  "bytes": 231832,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/gutkha-paper-lamination-machine-4.webp": {
+  "bytes": 360180,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/gutkha-paper-lamination-machine-5.webp": {
+  "bytes": 267324,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/gutkha-paper-lamination-machine-6.webp": {
+  "bytes": 182310,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/gutkha-paper-lamination-machine-7.webp": {
+  "bytes": 351864,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/gutkha-paper-lamination-machine-8.webp": {
+  "bytes": 335492,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/gutkha-paper-lamination-machine-9.webp": {
+  "bytes": 263740,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/high-speed-combi-lamination-machine-1.webp": {
+  "bytes": 373070,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/high-speed-combi-lamination-machine-10.webp": {
+  "bytes": 227390,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/high-speed-combi-lamination-machine-2.webp": {
+  "bytes": 363778,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/high-speed-combi-lamination-machine-3.webp": {
+  "bytes": 348102,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/high-speed-combi-lamination-machine-4.webp": {
+  "bytes": 332944,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/high-speed-combi-lamination-machine-5.webp": {
+  "bytes": 397294,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/high-speed-combi-lamination-machine-6.webp": {
+  "bytes": 315934,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/high-speed-combi-lamination-machine-7.webp": {
+  "bytes": 284650,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/high-speed-combi-lamination-machine-8.webp": {
+  "bytes": 357456,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/high-speed-combi-lamination-machine-9.webp": {
+  "bytes": 314642,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/high-speed-registered-lamination-machine-1.webp": {
+  "bytes": 265930,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/high-speed-registered-lamination-machine-2.webp": {
+  "bytes": 313744,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/high-speed-registered-lamination-machine-3.webp": {
+  "bytes": 261212,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/high-speed-registered-lamination-machine-4.webp": {
+  "bytes": 306452,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/high-speed-registered-lamination-machine-5.webp": {
+  "bytes": 236626,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/high-speed-registered-lamination-machine-6.webp": {
+  "bytes": 267636,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/industrial-registered-lamination-machine-1.webp": {
+  "bytes": 344886,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/industrial-registered-lamination-machine-2.webp": {
+  "bytes": 303338,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/industrial-registered-lamination-machine-3.webp": {
+  "bytes": 327328,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/industrial-registered-lamination-machine-4.webp": {
+  "bytes": 346656,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/industrial-registered-lamination-machine-5.webp": {
+  "bytes": 232054,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/industrial-registered-lamination-machine-6.webp": {
+  "bytes": 249858,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/mohindra-combi-lamination-machine-1.webp": {
+  "bytes": 269300,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/mohindra-combi-lamination-machine-10.webp": {
+  "bytes": 381000,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/mohindra-combi-lamination-machine-2.webp": {
+  "bytes": 290208,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/mohindra-combi-lamination-machine-3.webp": {
+  "bytes": 207980,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/mohindra-combi-lamination-machine-4.webp": {
+  "bytes": 391566,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/mohindra-combi-lamination-machine-5.webp": {
+  "bytes": 354202,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/mohindra-combi-lamination-machine-6.webp": {
+  "bytes": 244322,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/mohindra-combi-lamination-machine-7.webp": {
+  "bytes": 367746,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/mohindra-combi-lamination-machine-8.webp": {
+  "bytes": 328408,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/mohindra-combi-lamination-machine-9.webp": {
+  "bytes": 328752,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/mohindra-eco-solventless-lamination-machine-1.webp": {
+  "bytes": 332828,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/mohindra-eco-solventless-lamination-machine-10.webp": {
+  "bytes": 343338,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/mohindra-eco-solventless-lamination-machine-2.webp": {
+  "bytes": 376788,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/mohindra-eco-solventless-lamination-machine-3.webp": {
+  "bytes": 293656,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/mohindra-eco-solventless-lamination-machine-4.webp": {
+  "bytes": 371636,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/mohindra-eco-solventless-lamination-machine-5.webp": {
+  "bytes": 365450,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/mohindra-eco-solventless-lamination-machine-6.webp": {
+  "bytes": 223852,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/mohindra-eco-solventless-lamination-machine-7.webp": {
+  "bytes": 309990,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/mohindra-eco-solventless-lamination-machine-8.webp": {
+  "bytes": 328832,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/mohindra-eco-solventless-lamination-machine-9.webp": {
+  "bytes": 326072,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/mohindra-registered-lamination-machine-1.webp": {
+  "bytes": 234560,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/mohindra-registered-lamination-machine-2.webp": {
+  "bytes": 289192,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/mohindra-registered-lamination-machine-3.webp": {
+  "bytes": 293524,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/mohindra-registered-lamination-machine-4.webp": {
+  "bytes": 305966,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/mohindra-registered-lamination-machine-5.webp": {
+  "bytes": 393130,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/mohindra-registered-lamination-machine-6.webp": {
+  "bytes": 269726,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/mohindra-solvent-free-lamination-machine-1.webp": {
+  "bytes": 352716,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/mohindra-solvent-free-lamination-machine-10.webp": {
+  "bytes": 374000,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/mohindra-solvent-free-lamination-machine-2.webp": {
+  "bytes": 235578,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/mohindra-solvent-free-lamination-machine-3.webp": {
+  "bytes": 326736,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/mohindra-solvent-free-lamination-machine-4.webp": {
+  "bytes": 264518,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/mohindra-solvent-free-lamination-machine-5.webp": {
+  "bytes": 312302,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/mohindra-solvent-free-lamination-machine-6.webp": {
+  "bytes": 410538,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/mohindra-solvent-free-lamination-machine-7.webp": {
+  "bytes": 391664,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/mohindra-solvent-free-lamination-machine-8.webp": {
+  "bytes": 292964,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/mohindra-solvent-free-lamination-machine-9.webp": {
+  "bytes": 253120,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/mohindra-solventless-lamination-machine-1.webp": {
+  "bytes": 371320,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/mohindra-solventless-lamination-machine-10.webp": {
+  "bytes": 278282,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/mohindra-solventless-lamination-machine-2.webp": {
+  "bytes": 354360,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/mohindra-solventless-lamination-machine-3.webp": {
+  "bytes": 222174,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/mohindra-solventless-lamination-machine-4.webp": {
+  "bytes": 302796,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/mohindra-solventless-lamination-machine-5.webp": {
+  "bytes": 346060,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/mohindra-solventless-lamination-machine-6.webp": {
+  "bytes": 362974,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/mohindra-solventless-lamination-machine-7.webp": {
+  "bytes": 369378,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/mohindra-solventless-lamination-machine-8.webp": {
+  "bytes": 350422,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/mohindra-solventless-lamination-machine-9.webp": {
+  "bytes": 323570,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/pan-masala-paper-lamination-machine-1.webp": {
+  "bytes": 245924,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/pan-masala-paper-lamination-machine-10.webp": {
+  "bytes": 331536,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/pan-masala-paper-lamination-machine-2.webp": {
+  "bytes": 312902,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/pan-masala-paper-lamination-machine-3.webp": {
+  "bytes": 319182,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/pan-masala-paper-lamination-machine-4.webp": {
+  "bytes": 263410,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/pan-masala-paper-lamination-machine-5.webp": {
+  "bytes": 231786,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/pan-masala-paper-lamination-machine-6.webp": {
+  "bytes": 292794,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/pan-masala-paper-lamination-machine-7.webp": {
+  "bytes": 331686,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/pan-masala-paper-lamination-machine-8.webp": {
+  "bytes": 269206,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/pan-masala-paper-lamination-machine-9.webp": {
+  "bytes": 320212,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/registered-lamination-machine-1.webp": {
+  "bytes": 212684,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/registered-lamination-machine-2.webp": {
+  "bytes": 319500,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/registered-lamination-machine-3.webp": {
+  "bytes": 300920,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/registered-lamination-machine-4.webp": {
+  "bytes": 397396,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/registered-lamination-machine-5.webp": {
+  "bytes": 196986,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/registered-lamination-machine-6.webp": {
+  "bytes": 297564,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/solvent-based-and-solventless-combi-lamination-machine-1.webp": {
+  "bytes": 302276,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/solvent-based-and-solventless-combi-lamination-machine-10.webp": {
+  "bytes": 374568,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/solvent-based-and-solventless-combi-lamination-machine-2.webp": {
+  "bytes": 381446,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/solvent-based-and-solventless-combi-lamination-machine-3.webp": {
+  "bytes": 309846,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/solvent-based-and-solventless-combi-lamination-machine-4.webp": {
+  "bytes": 375684,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/solvent-based-and-solventless-combi-lamination-machine-5.webp": {
+  "bytes": 365520,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/solvent-based-and-solventless-combi-lamination-machine-6.webp": {
+  "bytes": 245368,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/solvent-based-and-solventless-combi-lamination-machine-7.webp": {
+  "bytes": 361774,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/solvent-based-and-solventless-combi-lamination-machine-8.webp": {
+  "bytes": 215212,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/solvent-based-and-solventless-combi-lamination-machine-9.webp": {
+  "bytes": 396710,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/solvent-based-combi-lamination-machine-1.webp": {
+  "bytes": 381124,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/solvent-based-combi-lamination-machine-10.webp": {
+  "bytes": 269854,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/solvent-based-combi-lamination-machine-2.webp": {
+  "bytes": 343510,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/solvent-based-combi-lamination-machine-3.webp": {
+  "bytes": 370616,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/solvent-based-combi-lamination-machine-4.webp": {
+  "bytes": 251874,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/solvent-based-combi-lamination-machine-5.webp": {
+  "bytes": 368350,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/solvent-based-combi-lamination-machine-6.webp": {
+  "bytes": 298158,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/solvent-based-combi-lamination-machine-7.webp": {
+  "bytes": 346266,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/solvent-based-combi-lamination-machine-8.webp": {
+  "bytes": 258522,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/solvent-based-combi-lamination-machine-9.webp": {
+  "bytes": 333438,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/solvent-free-lamination-machine-1.webp": {
+  "bytes": 263564,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/solvent-free-lamination-machine-10.webp": {
+  "bytes": 197550,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/solvent-free-lamination-machine-2.webp": {
+  "bytes": 321336,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/solvent-free-lamination-machine-3.webp": {
+  "bytes": 354662,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/solvent-free-lamination-machine-4.webp": {
+  "bytes": 376956,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/solvent-free-lamination-machine-5.webp": {
+  "bytes": 386794,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/solvent-free-lamination-machine-6.webp": {
+  "bytes": 257460,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/solvent-free-lamination-machine-7.webp": {
+  "bytes": 357622,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/solvent-free-lamination-machine-8.webp": {
+  "bytes": 359432,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/solvent-free-lamination-machine-9.webp": {
+  "bytes": 337436,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/solventless-combi-lamination-machine-1.webp": {
+  "bytes": 362056,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/solventless-combi-lamination-machine-10.webp": {
+  "bytes": 377810,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/solventless-combi-lamination-machine-2.webp": {
+  "bytes": 303020,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/solventless-combi-lamination-machine-3.webp": {
+  "bytes": 229778,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/solventless-combi-lamination-machine-4.webp": {
+  "bytes": 316634,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/solventless-combi-lamination-machine-5.webp": {
+  "bytes": 365646,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/solventless-combi-lamination-machine-6.webp": {
+  "bytes": 320408,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/solventless-combi-lamination-machine-7.webp": {
+  "bytes": 376056,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/solventless-combi-lamination-machine-8.webp": {
+  "bytes": 242098,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/solventless-combi-lamination-machine-9.webp": {
+  "bytes": 328378,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/solventless-lamination-machine-1.webp": {
+  "bytes": 274700,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/solventless-lamination-machine-10.webp": {
+  "bytes": 199790,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/solventless-lamination-machine-2.webp": {
+  "bytes": 245410,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/solventless-lamination-machine-3.webp": {
+  "bytes": 273136,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/solventless-lamination-machine-4.webp": {
+  "bytes": 287398,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/solventless-lamination-machine-5.webp": {
+  "bytes": 261466,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/solventless-lamination-machine-6.webp": {
+  "bytes": 294328,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/solventless-lamination-machine-7.webp": {
+  "bytes": 212408,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/solventless-lamination-machine-8.webp": {
+  "bytes": 227486,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/sample-images/solventless-lamination-machine-9.webp": {
+  "bytes": 203092,
+  "width": 1536,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ },
+ "/img/samples/combi-lamination-machine-1.webp": {
+  "bytes": 126100,
+  "width": 840,
+  "widths": [
+   480,
+   720
+  ]
+ },
+ "/img/samples/combi-lamination-machine-2.webp": {
+  "bytes": 83766,
+  "width": 840,
+  "widths": [
+   480,
+   720
+  ]
+ },
+ "/img/samples/combi-lamination-machine-3.webp": {
+  "bytes": 129374,
+  "width": 840,
+  "widths": [
+   480,
+   720
+  ]
+ },
+ "/img/samples/combi-lamination-machine-4.webp": {
+  "bytes": 130314,
+  "width": 840,
+  "widths": [
+   480,
+   720
+  ]
+ },
+ "/img/samples/combi-lamination-machine-5.webp": {
+  "bytes": 129134,
+  "width": 840,
+  "widths": [
+   480,
+   720
+  ]
+ },
+ "/img/samples/combi-lamination-machine-6.webp": {
+  "bytes": 138938,
+  "width": 840,
+  "widths": [
+   480,
+   720
+  ]
+ },
+ "/img/samples/eco-solventless-lamination-machine-1.webp": {
+  "bytes": 118310,
+  "width": 840,
+  "widths": [
+   480,
+   720
+  ]
+ },
+ "/img/samples/eco-solventless-lamination-machine-2.webp": {
+  "bytes": 143214,
+  "width": 840,
+  "widths": [
+   480,
+   720
+  ]
+ },
+ "/img/samples/eco-solventless-lamination-machine-3.webp": {
+  "bytes": 99874,
+  "width": 840,
+  "widths": [
+   480,
+   720
+  ]
+ },
+ "/img/samples/eco-solventless-lamination-machine-4.webp": {
+  "bytes": 148446,
+  "width": 840,
+  "widths": [
+   480,
+   720
+  ]
+ },
+ "/img/samples/eco-solventless-lamination-machine-5.webp": {
+  "bytes": 97942,
+  "width": 840,
+  "widths": [
+   480,
+   720
+  ]
+ },
+ "/img/samples/eco-solventless-lamination-machine-6.webp": {
+  "bytes": 103108,
+  "width": 840,
+  "widths": [
+   480,
+   720
+  ]
+ },
+ "/img/samples/registered-lamination-machine-1.webp": {
+  "bytes": 97390,
+  "width": 840,
+  "widths": [
+   480,
+   720
+  ]
+ },
+ "/img/samples/registered-lamination-machine-2.webp": {
+  "bytes": 91316,
+  "width": 840,
+  "widths": [
+   480,
+   720
+  ]
+ },
+ "/img/samples/solventless-lamination-machine-1.webp": {
+  "bytes": 112310,
+  "width": 840,
+  "widths": [
+   480,
+   720
+  ]
+ },
+ "/img/samples/solventless-lamination-machine-2.webp": {
+  "bytes": 151874,
+  "width": 840,
+  "widths": [
+   480,
+   720
+  ]
+ },
+ "/img/samples/solventless-lamination-machine-3.webp": {
+  "bytes": 87384,
+  "width": 840,
+  "widths": [
+   480,
+   720
+  ]
+ },
+ "/img/samples/solventless-lamination-machine-4.webp": {
+  "bytes": 103018,
+  "width": 840,
+  "widths": [
+   480,
+   720
+  ]
+ },
+ "/img/samples/solventless-lamination-machine-5.webp": {
+  "bytes": 106774,
+  "width": 840,
+  "widths": [
+   480,
+   720
+  ]
+ },
+ "/img/samples/solventless-lamination-machine-6.webp": {
+  "bytes": 67234,
+  "width": 840,
+  "widths": [
+   480,
+   720
+  ]
+ },
+ "/img/videos/hero-banner-poster.webp": {
+  "bytes": 84398,
+  "width": 1920,
+  "widths": [
+   480,
+   720,
+   1000
+  ]
+ }
+}

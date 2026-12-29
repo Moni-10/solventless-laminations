@@ -1,0 +1,19 @@
+{
+  "links": {
+    "errors": [],
+    "warnings": [],
+    "info": {
+      "linksChecked": 2596
+    }
+  },
+  "assets": {
+    "errors": [],
+    "warnings": [
+      "missing file /img/icon-blockquote.svg (used by css/custom.css) - template style for blockquotes, not used on any page",
+      "missing file /img/hero-banner.webp (used by css/custom.css, css/site.css) - template style .lam-hero, not used on any page"
+    ],
+    "info": {
+      "filesChecked": 363
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "errors": [],
+  "warnings": [],
+  "info": {
+    "totalPageUrls": 34,
+    "sitemaps": {
+      "sitemap-pages.xml": 8,
+      "sitemap-main-products.xml": 4,
+      "sitemap-category-products.xml": 1,
+      "sitemap-sub-products.xml": 21,
+      "sitemap-images.xml": 30,
+      "sitemap-blogs.xml": "live from the blog panel (PHP), test on the server"
+    }
+  }
+}

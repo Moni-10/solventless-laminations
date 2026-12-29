@@ -1,0 +1,333 @@
+/* Privacy Policy, Terms & Conditions, Disclaimer and Sitemap pages only.
+   Every rule is scoped to .page-privacy-policy, which no other page uses. */
+
+/* Page title */
+main:has(> .page-privacy-policy) .page-header .page-header-box h1 {
+  font-size: 40px;
+  line-height: 1.25;
+  letter-spacing: -0.01em;
+  margin-bottom: 0;
+}
+
+.page-privacy-policy {
+  padding: 50px 0 70px;
+  counter-reset: legal-section;
+}
+
+/* Side menu */
+.page-privacy-policy .page-single-sidebar {
+  top: 115px;
+  margin-right: 0;
+}
+.page-privacy-policy .page-category-list,
+.page-privacy-policy .sidebar-cta-box,
+.page-privacy-policy .privacy-policy-entry {
+  background: var(--white-color);
+  border: 1px solid var(--divider-color);
+  border-radius: 14px;
+  box-shadow: 0 6px 24px rgb(14 13 10 / 4%);
+}
+.page-privacy-policy .page-category-list {
+  margin-bottom: 20px;
+  padding: 18px 12px 12px;
+}
+.page-privacy-policy .page-category-list::before {
+  content: "On this page";
+  display: block;
+  padding: 0 10px 10px;
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 1.4;
+  color: var(--primary-color);
+}
+.page-privacy-policy .page-category-list ul {
+  padding: 0;
+  counter-reset: legal-menu;
+}
+.page-privacy-policy .page-category-list ul li {
+  counter-increment: legal-menu;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+.page-privacy-policy .page-category-list.privacy-policy-sidebar-list ul li a {
+  display: flex;
+  gap: 8px;
+  padding: 7px 10px;
+  border-radius: 8px;
+  font-size: 14px;
+  line-height: 1.45;
+  text-transform: none;
+}
+.page-privacy-policy .page-category-list.privacy-policy-sidebar-list ul li a::before {
+  content: counter(legal-menu) ".";
+  display: block;
+  position: static;
+  flex: 0 0 20px;
+  width: auto;
+  height: auto;
+  background: none;
+  transform: none;
+  font-weight: 600;
+  color: var(--accent-color);
+}
+.page-privacy-policy .page-category-list ul li a:hover {
+  background: var(--secondary-color);
+  color: var(--primary-color);
+}
+
+/* Help box */
+.page-privacy-policy .sidebar-cta-box {
+  padding: 18px 22px;
+}
+.page-privacy-policy .sidebar-cta-box .sidebar-cta-title {
+  max-width: none;
+  margin: 0;
+  font-size: 16px;
+  line-height: 1.4;
+}
+.page-privacy-policy .sidebar-cta-box ul {
+  margin-top: 12px;
+  padding-top: 12px;
+}
+.page-privacy-policy .sidebar-cta-box ul li {
+  margin-bottom: 8px;
+  font-size: 14px;
+}
+.page-privacy-policy .sidebar-cta-box ul li a img {
+  max-width: 16px;
+}
+
+/* Text */
+.page-privacy-policy .privacy-policy-entry {
+  padding: 32px 36px;
+}
+.page-privacy-policy .privacy-policy-entry :is(p, li) {
+  font-size: 15px;
+  line-height: 1.7;
+}
+.page-privacy-policy .privacy-policy-entry-header {
+  margin-bottom: 26px;
+}
+.page-privacy-policy .privacy-policy-entry-header h2 {
+  margin-bottom: 10px;
+  font-size: 22px;
+  line-height: 1.35;
+}
+.page-privacy-policy .privacy-policy-entry-item {
+  counter-increment: legal-section;
+  margin: 0;
+  padding: 24px 0;
+  border-top: 1px solid var(--divider-color);
+  scroll-margin-top: 110px;
+}
+.page-privacy-policy .privacy-policy-entry-item:last-child {
+  padding-bottom: 0;
+}
+.page-privacy-policy .privacy-policy-entry-item .section-title {
+  margin: 0;
+  text-align: left;
+}
+.page-privacy-policy .privacy-policy-entry-item .section-title h2 {
+  display: flex;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  font-size: 19px;
+  font-weight: 700;
+  line-height: 1.4;
+  letter-spacing: 0;
+}
+.page-privacy-policy .privacy-policy-entry-item .section-title h2::before {
+  content: counter(legal-section) ".";
+  color: var(--accent-color);
+}
+.page-privacy-policy .privacy-policy-entry-item .section-title p {
+  margin: 8px 0 0;
+}
+.page-privacy-policy .privacy-policy-entry-item-content-box {
+  margin: 10px 0 0;
+}
+.page-privacy-policy .privacy-policy-entry-item-content-box ul li {
+  margin-bottom: 5px;
+}
+.page-privacy-policy .privacy-policy-entry-item-content-box ul li::marker {
+  color: var(--accent-color);
+}
+.page-privacy-policy .privacy-policy-entry-item :is(p, li) a {
+  color: var(--primary-color);
+  text-decoration: underline;
+  text-decoration-color: var(--accent-color);
+  text-underline-offset: 3px;
+}
+.page-privacy-policy .privacy-policy-entry-item :is(p, li) a:hover {
+  color: var(--accent-color);
+}
+
+/* Sitemap: a tree with lines from each branch to its pages */
+.page-privacy-policy .lam-map-card {
+  max-width: 980px;
+  margin-inline: auto;
+}
+.page-privacy-policy .lam-map {
+  --line: #d9b77c;
+  --step: 34px;
+}
+.page-privacy-policy .lam-map ul {
+  margin: 0;
+  padding: 0 0 0 var(--step);
+  list-style: none;
+}
+.page-privacy-policy .lam-map li {
+  position: relative;
+  margin: 0;
+  padding: 10px 0 0;
+}
+.page-privacy-policy .lam-map li::before {
+  content: "";
+  position: absolute;
+  left: calc(var(--step) / -2);
+  top: 0;
+  width: calc(var(--step) / 2);
+  height: 30px;
+  border: solid var(--line);
+  border-width: 0 0 2px 2px;
+  border-radius: 0 0 0 9px;
+}
+.page-privacy-policy .lam-map li:not(:last-child)::after {
+  content: "";
+  position: absolute;
+  left: calc(var(--step) / -2);
+  top: 0;
+  bottom: 0;
+  border-left: 2px solid var(--line);
+}
+.page-privacy-policy .lam-map-root,
+.page-privacy-policy .lam-map-link,
+.page-privacy-policy .lam-map-node {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  min-height: 40px;
+  max-width: 100%;
+  padding: 7px 15px;
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.35;
+  color: #0e0d0a;
+  background: #ffffff;
+  border: 1px solid #ead9ba;
+  border-radius: 10px;
+}
+.page-privacy-policy .lam-map i {
+  flex: none;
+  width: 18px;
+  font-size: 14px;
+  text-align: center;
+  color: #a96a17;
+}
+.page-privacy-policy .lam-map-root {
+  font-size: 17px;
+  color: #f3cf86;
+  background: #0e0d0a;
+  border-color: #c48126;
+}
+.page-privacy-policy .lam-map a.lam-map-root i {
+  color: #f3cf86;
+}
+.page-privacy-policy .lam-map-node {
+  cursor: pointer;
+  list-style: none;
+  background: linear-gradient(135deg, #f3cf86, #d9993c);
+  border-color: transparent;
+}
+.page-privacy-policy .lam-map-node::-webkit-details-marker {
+  display: none;
+}
+.page-privacy-policy .lam-map-node i {
+  color: #0e0d0a;
+}
+.page-privacy-policy .lam-map-node.lam-map-cat {
+  background: #fbe9c8;
+  border-color: #e3bd7b;
+}
+.page-privacy-policy .lam-map-node.lam-map-sub {
+  background: #fdf6e9;
+  border-color: #e9d3a8;
+}
+.page-privacy-policy .lam-map-node :is(h3, h4, h5) {
+  margin: 0;
+  font-size: inherit;
+  font-weight: 700;
+  line-height: inherit;
+}
+.page-privacy-policy .lam-map-node::after {
+  content: "";
+  flex: none;
+  width: 8px;
+  height: 8px;
+  margin: 0 2px 0 6px;
+  border: solid #0e0d0a;
+  border-width: 0 2px 2px 0;
+  transform: rotate(-45deg);
+  transition: transform 0.2s ease;
+}
+.page-privacy-policy .lam-map details[open] > .lam-map-node::after {
+  transform: translateY(-2px) rotate(45deg);
+}
+.page-privacy-policy .lam-map-node a {
+  color: inherit;
+}
+.page-privacy-policy .lam-map a.lam-map-link:hover {
+  background: #fdf0d6;
+  border-color: #c48126;
+}
+.page-privacy-policy .lam-map-node a:hover {
+  text-decoration: underline;
+}
+@media (max-width: 767px) {
+  .page-privacy-policy .lam-map {
+    --step: 18px;
+  }
+  .page-privacy-policy .lam-map-root,
+  .page-privacy-policy .lam-map-link,
+  .page-privacy-policy .lam-map-node {
+    gap: 6px;
+    padding: 7px 9px;
+    font-size: 13.5px;
+  }
+}
+
+@media (max-width: 991px) {
+  .page-privacy-policy {
+    padding: 35px 0 50px;
+  }
+  .page-privacy-policy .page-single-sidebar {
+    position: static;
+    margin-bottom: 20px;
+  }
+  .page-privacy-policy .privacy-policy-entry-item {
+    scroll-margin-top: 90px;
+  }
+}
+@media (max-width: 767px) {
+  main:has(> .page-privacy-policy) .page-header .page-header-box h1 {
+    font-size: 28px;
+  }
+  .page-privacy-policy .privacy-policy-entry {
+    padding: 22px 18px;
+  }
+  .page-privacy-policy .privacy-policy-entry :is(p, li) {
+    font-size: 14.5px;
+  }
+  .page-privacy-policy .privacy-policy-entry-header h2 {
+    font-size: 19px;
+  }
+  .page-privacy-policy .privacy-policy-entry-item {
+    padding: 18px 0;
+  }
+  .page-privacy-policy .privacy-policy-entry-item .section-title h2 {
+    font-size: 17px;
+  }
+}

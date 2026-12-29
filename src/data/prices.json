@@ -1,0 +1,87 @@
+{
+  "currency": "INR",
+  "type": "estimated",
+  "sets": {
+    "solventless": [
+      {
+        "size": "42 inch (1066.8 mm)",
+        "amount": 5500000
+      },
+      {
+        "size": "52 inch (1320.8 mm)",
+        "amount": 5800000
+      },
+      {
+        "size": "62 inch (1574.8 mm)",
+        "amount": 6000000
+      },
+      {
+        "size": "72 inch (1828.8 mm)",
+        "amount": 6500000
+      },
+      {
+        "size": "82 inch (2082.8 mm)",
+        "amount": 7000000
+      }
+    ],
+    "registered": [
+      {
+        "size": "42 inch (1066.8 mm)",
+        "amount": 6200000
+      },
+      {
+        "size": "52 inch (1320.8 mm)",
+        "amount": 6600000
+      },
+      {
+        "size": "62 inch (1574.8 mm)",
+        "amount": 7000000
+      },
+      {
+        "size": "72 inch (1828.8 mm)",
+        "amount": 8000000
+      },
+      {
+        "size": "82 inch (2082.8 mm)",
+        "amount": 9000000
+      }
+    ],
+    "eco": [
+      {
+        "size": "40 inch (1016 mm)",
+        "amount": 4000000
+      },
+      {
+        "size": "50 inch (1270 mm)",
+        "amount": 4200000
+      }
+    ]
+  },
+  "machines": {
+    "solventless-lamination-machine": "solventless",
+    "combi-lamination-machine": "solventless",
+    "eco-solventless-lamination-machine": "eco",
+    "gutkha-paper-lamination-machine": "",
+    "pan-masala-paper-lamination-machine": "",
+    "registered-lamination-machine": "registered",
+    "automatic-registered-lamination-machine": "",
+    "mohindra-registered-lamination-machine": "",
+    "industrial-registered-lamination-machine": "",
+    "high-speed-registered-lamination-machine": "",
+    "solvent-free-lamination-machine": "",
+    "mohindra-solventless-lamination-machine": "",
+    "mohindra-solvent-free-lamination-machine": "",
+    "automatic-solventless-lamination-machine": "",
+    "automatic-free-solventless-lamination-machine": "",
+    "mohindra-combi-lamination-machine": "",
+    "automatic-combi-lamination-machine": "",
+    "high-speed-combi-lamination-machine": "",
+    "solventless-combi-lamination-machine": "",
+    "solvent-based-combi-lamination-machine": "",
+    "solvent-based-and-solventless-combi-lamination-machine": "",
+    "mohindra-eco-solventless-lamination-machine": "",
+    "compact-eco-solventless-lamination-machine": "",
+    "automatic-eco-solventless-lamination-machine": "",
+    "eco-solvent-free-lamination-machine": ""
+  }
+}

@@ -1,0 +1,1155 @@
+[
+  {
+    "slug": "404",
+    "type": "error",
+    "published": true,
+    "indexable": false,
+    "title": "Page Not Found | Mohindra Mechanical Works",
+    "description": "",
+    "keywords": [],
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "href": "/"
+      },
+      {
+        "name": "404 Error Page"
+      }
+    ],
+    "image": "/img/machine/mohindra-solventless-lamination-machine.webp?v=5",
+    "dateModified": "2026-12-28"
+  },
+  {
+    "slug": "about",
+    "type": "page",
+    "published": true,
+    "indexable": true,
+    "title": "About Us | Mohindra Solventless Lamination Machine Manufacturer",
+    "description": "Learn about Mohindra Mechanical Works, an Indian manufacturer of Solventless, ECO Solventless, Registered and Combi Lamination Machines.",
+    "keywords": [
+      "Lamination Machine Manufacturer in India",
+      "Industrial Lamination Machinery Manufacturer",
+      "Mohindra Mechanical Works New Delhi",
+      "Flexible Packaging Machinery Manufacturer"
+    ],
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "href": "/"
+      },
+      {
+        "name": "About us"
+      }
+    ],
+    "image": "/img/about/about-company.webp?v=2",
+    "dateModified": "2026-12-28"
+  },
+  {
+    "slug": "automatic-combi-lamination-machine-manufacturer",
+    "type": "sub-product",
+    "published": true,
+    "indexable": true,
+    "title": "Automatic Combi Lamination Machine: Manufacturer & Supplier India",
+    "description": "Automatic Combi Lamination Machines from Mohindra Mechanical Works in India have Siemens automation and separate coating heads for solvent and solventless processes.",
+    "keywords": [
+      "Fully Automatic Combi Laminator",
+      "Siemens Combi Lamination Machine",
+      "Automatic Dual Coating Head Lamination Machine",
+      "Servo Controlled Combi Lamination Machine",
+      "MMW Machine"
+    ],
+    "name": "Automatic Combi Lamination Machine",
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "href": "/"
+      },
+      {
+        "name": "Lamination Machine",
+        "href": "/products/"
+      },
+      {
+        "name": "Combi Lamination Machine",
+        "href": "/combi-lamination-machine-manufacturer/"
+      },
+      {
+        "name": "Automatic Combi Lamination Machine"
+      }
+    ],
+    "image": "/img/machine/automatic-combi-lamination-machine.webp?v=5",
+    "dateModified": "2026-12-28"
+  },
+  {
+    "slug": "automatic-eco-solventless-lamination-machine-250-mpm",
+    "type": "sub-product",
+    "published": true,
+    "indexable": true,
+    "title": "Automatic ECO Solventless Lamination Machine | Manufacturer India",
+    "description": "Automatic ECO Solventless Lamination Machines from Mohindra Mechanical Works in India use induction motors and automatic tension control for solvent-free lamination.",
+    "keywords": [
+      "Automatic ECO Solventless Laminator",
+      "Induction Motor Solventless Lamination Machine",
+      "Automatic 250 MPM Lamination Machine",
+      "Automatic ECO Lamination Machine Manufacturer",
+      "MMW Machine"
+    ],
+    "name": "Automatic ECO Solventless Lamination Machine",
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "href": "/"
+      },
+      {
+        "name": "Lamination Machine",
+        "href": "/products/"
+      },
+      {
+        "name": "ECO-Solventless Lamination Machine",
+        "href": "/eco-solventless-lamination-machine/"
+      },
+      {
+        "name": "Automatic ECO Solventless Lamination Machine"
+      }
+    ],
+    "image": "/img/machine/automatic-eco-solventless-lamination-machine.webp?v=5",
+    "dateModified": "2026-12-28"
+  },
+  {
+    "slug": "automatic-free-solventless-lamination-machine-india",
+    "type": "sub-product",
+    "published": true,
+    "indexable": true,
+    "title": "Automatic Free Solventless Lamination Machine Made in India | MMW",
+    "description": "Mohindra Mechanical Works manufactures Automatic Free Solventless Lamination Machines in India for solvent-free adhesive coating and precise flexible web lamination.",
+    "keywords": [
+      "Automatic Solvent Free Lamination Machine",
+      "Automatic Solvent Free Laminator",
+      "Solvent Free Adhesive Lamination Machine",
+      "Automatic Flexible Packaging Laminator",
+      "MMW Machine"
+    ],
+    "name": "Automatic Free Solventless Lamination Machine",
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "href": "/"
+      },
+      {
+        "name": "Lamination Machine",
+        "href": "/products/"
+      },
+      {
+        "name": "Solventless Lamination Machine",
+        "href": "/solventless-lamination-machine/"
+      },
+      {
+        "name": "Solvent Free Lamination Machine",
+        "href": "/solvent-free-lamination-machine/"
+      },
+      {
+        "name": "Automatic Free Solventless Lamination Machine"
+      }
+    ],
+    "image": "/img/machine/automatic-free-solventless-lamination-machine.webp?v=5",
+    "dateModified": "2026-12-28"
+  },
+  {
+    "slug": "automatic-registered-lamination-machine-india",
+    "type": "sub-product",
+    "published": true,
+    "indexable": true,
+    "title": "Automatic Registered Lamination Machine | Manufacturer from India",
+    "description": "Mohindra Mechanical Works manufactures Automatic Registered Lamination Machines in India with Siemens servo control and encoder feedback for precise web positioning.",
+    "keywords": [
+      "Automatic Window Lamination Machine",
+      "Servo Controlled Registered Lamination Machine",
+      "Automatic Film Registration Machine",
+      "Automatic Registered Solventless Laminator",
+      "MMW Machine"
+    ],
+    "name": "Automatic Registered Lamination Machine",
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "href": "/"
+      },
+      {
+        "name": "Lamination Machine",
+        "href": "/products/"
+      },
+      {
+        "name": "Registered Lamination Machine",
+        "href": "/registered-lamination-machine-manufacturer/"
+      },
+      {
+        "name": "Automatic Registered Lamination Machine"
+      }
+    ],
+    "image": "/img/machine/automatic-registered-lamination-machine.webp?v=5",
+    "dateModified": "2026-12-29"
+  },
+  {
+    "slug": "automatic-solventless-lamination-machine-450-mpm",
+    "type": "sub-product",
+    "published": true,
+    "indexable": true,
+    "title": "Automatic Solventless Lamination Machine: Manufacturer from India",
+    "description": "Automatic Solventless Lamination Machines from Mohindra Mechanical Works, India, feature Siemens automation and stable web tension for flexible packaging production.",
+    "keywords": [
+      "Fully Automatic Solventless Laminator",
+      "Servo Controlled Lamination Machine",
+      "Automatic Film Lamination Machine",
+      "Automatic Solventless Lamination Machine Manufacturer",
+      "MMW Machine"
+    ],
+    "name": "Automatic Solventless Lamination Machine",
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "href": "/"
+      },
+      {
+        "name": "Lamination Machine",
+        "href": "/products/"
+      },
+      {
+        "name": "Solventless Lamination Machine",
+        "href": "/solventless-lamination-machine/"
+      },
+      {
+        "name": "Solvent Free Lamination Machine",
+        "href": "/solvent-free-lamination-machine/"
+      },
+      {
+        "name": "Automatic Solventless Lamination Machine"
+      }
+    ],
+    "image": "/img/machine/automatic-solventless-lamination-machine.webp?v=5",
+    "dateModified": "2026-12-28"
+  },
+  {
+    "slug": "combi-lamination-machine-manufacturer",
+    "type": "main-product",
+    "published": true,
+    "indexable": true,
+    "title": "Combi Lamination Machine | Manufacturer & Supplier in India - MMW",
+    "description": "Mohindra Mechanical Works manufactures Combi Lamination Machines in New Delhi, India, with dual coating heads for solventless and solvent based lamination processes.",
+    "keywords": [
+      "Combi Lamination Machine",
+      "Dual Head Lamination Machine",
+      "Solventless and Solvent Based Lamination Machine",
+      "Automatic Combi Lamination Machine",
+      "Combi Lamination Machine Manufacturer",
+      "MMW Machine"
+    ],
+    "name": "Combi Lamination Machine",
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "href": "/"
+      },
+      {
+        "name": "Lamination Machine",
+        "href": "/products/"
+      },
+      {
+        "name": "Combi Lamination Machine"
+      }
+    ],
+    "image": "/img/machine/mohindra-combi-lamination-machine.webp?v=5",
+    "dateModified": "2026-12-28"
+  },
+  {
+    "slug": "compact-eco-solventless-lamination-machine-250-mpm",
+    "type": "sub-product",
+    "published": true,
+    "indexable": true,
+    "title": "Compact ECO Solventless Lamination Machine: Manufacturer in India",
+    "description": "Compact ECO Solventless Lamination Machines from Mohindra Mechanical Works in India offer solvent-free adhesive lamination at 200–250 MPM for flexible packaging use.",
+    "keywords": [
+      "Compact Solventless Laminator",
+      "Space Saving Solventless Lamination Machine",
+      "Budget Friendly Solventless Lamination Machine",
+      "Compact 250 MPM Lamination Machine",
+      "MMW Machine"
+    ],
+    "name": "Compact ECO Solventless Lamination Machine",
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "href": "/"
+      },
+      {
+        "name": "Lamination Machine",
+        "href": "/products/"
+      },
+      {
+        "name": "ECO-Solventless Lamination Machine",
+        "href": "/eco-solventless-lamination-machine/"
+      },
+      {
+        "name": "Compact ECO Solventless Lamination Machine"
+      }
+    ],
+    "image": "/img/machine/compact-eco-solventless-lamination-machine.webp?v=5",
+    "dateModified": "2026-12-28"
+  },
+  {
+    "slug": "contact",
+    "type": "page",
+    "published": true,
+    "indexable": true,
+    "title": "Contact Us | Mohindra Solventless Lamination Machine Manufacturer",
+    "description": "Contact Mohindra Mechanical Works for lamination machine enquiries and quotations. Call +91 9988440777 or email info@mohindraroto.com.",
+    "keywords": [
+      "Lamination Machine Enquiry",
+      "Lamination Machine Manufacturer Contact",
+      "Mohindra Mechanical Works Contact Details",
+      "Lamination Machine Quotation"
+    ],
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "href": "/"
+      },
+      {
+        "name": "Contact us"
+      }
+    ],
+    "image": "/img/machine/mohindra-solventless-lamination-machine.webp?v=5",
+    "dateModified": "2026-12-28"
+  },
+  {
+    "slug": "disclaimer",
+    "type": "page",
+    "published": true,
+    "indexable": true,
+    "title": "Website Disclaimer | Mohindra Mechanical Works Lamination Machine",
+    "description": "Read the Mohindra Mechanical Works website disclaimer regarding product specifications, machine descriptions, pricing details and the use of content on this website.",
+    "keywords": [
+      "Website Disclaimer",
+      "Product Information Disclaimer",
+      "Machinery Specification Disclaimer",
+      "Mohindra Mechanical Works Legal Disclaimer"
+    ],
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "href": "/"
+      },
+      {
+        "name": "Disclaimer"
+      }
+    ],
+    "image": "/img/machine/mohindra-solventless-lamination-machine.webp?v=5",
+    "dateModified": "2026-12-28"
+  },
+  {
+    "slug": "eco-solvent-free-lamination-machine-india",
+    "type": "sub-product",
+    "published": true,
+    "indexable": true,
+    "title": "ECO Solvent Free Lamination Machine | Manufacturer in India - MMW",
+    "description": "ECO Solvent Free Lamination Machines from Mohindra Mechanical Works in New Delhi, India, laminate flexible packaging films with solvent-free adhesive at 200–250 MPM.",
+    "keywords": [
+      "Economical Solvent Free Lamination Machine",
+      "ECO Solvent Free Film Laminator",
+      "Solvent Free Flexible Packaging Machinery",
+      "ECO Solvent Free Lamination Machine Manufacturer",
+      "MMW Machine"
+    ],
+    "name": "ECO Solvent Free Lamination Machine",
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "href": "/"
+      },
+      {
+        "name": "Lamination Machine",
+        "href": "/products/"
+      },
+      {
+        "name": "ECO-Solventless Lamination Machine",
+        "href": "/eco-solventless-lamination-machine/"
+      },
+      {
+        "name": "ECO Solvent Free Lamination Machine"
+      }
+    ],
+    "image": "/img/machine/eco-solvent-free-lamination-machine.webp?v=5",
+    "dateModified": "2026-12-28"
+  },
+  {
+    "slug": "eco-solventless-lamination-machine",
+    "type": "main-product",
+    "published": true,
+    "indexable": true,
+    "title": "ECO Solventless Lamination Machine: 250 MPM Manufacturer in India",
+    "description": "Mohindra Mechanical Works manufactures ECO solventless lamination machines in New Delhi, India, with 200–250 MPM speed, induction motors and precise tension control.",
+    "keywords": [
+      "ECO Solventless Lamination Machine",
+      "Compact ECO Solventless Lamination Machine",
+      "Automatic ECO Solventless Lamination Machine",
+      "250 MPM Solventless Lamination Machine",
+      "ECO Solvent Free Lamination Machine",
+      "MMW Machine"
+    ],
+    "name": "ECO-Solventless Lamination Machine",
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "href": "/"
+      },
+      {
+        "name": "Lamination Machine",
+        "href": "/products/"
+      },
+      {
+        "name": "ECO-Solventless Lamination Machine"
+      }
+    ],
+    "image": "/img/machine/mohindra-eco-solventless-lamination-machine.webp?v=5",
+    "dateModified": "2026-12-28"
+  },
+  {
+    "slug": "gutkha-paper-lamination-machine-manufacturer",
+    "type": "sub-product",
+    "published": true,
+    "indexable": true,
+    "title": "Gutkha Paper Lamination Machine Manufacturer in India by Mohindra",
+    "description": "Mohindra Mechanical Works manufactures Gutkha Paper Lamination Machines in New Delhi, India, for bonding paper and films used in flexible packaging production lines.",
+    "keywords": [
+      "Gutkha Packaging Lamination Machine",
+      "Gutkha Pouch Lamination Machine",
+      "Paper Film Lamination Machine",
+      "Gutkha Paper Lamination Machine Manufacturer",
+      "MMW Machine"
+    ],
+    "name": "Gutkha Paper Lamination Machine",
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "href": "/"
+      },
+      {
+        "name": "Lamination Machine",
+        "href": "/products/"
+      },
+      {
+        "name": "Solventless Lamination Machine",
+        "href": "/solventless-lamination-machine/"
+      },
+      {
+        "name": "Solvent Free Lamination Machine",
+        "href": "/solvent-free-lamination-machine/"
+      },
+      {
+        "name": "Gutkha Paper Lamination Machine"
+      }
+    ],
+    "image": "/img/machine/gutkha-paper-lamination-machine.webp?v=5",
+    "dateModified": "2026-12-28"
+  },
+  {
+    "slug": "high-speed-combi-lamination-machine-450-mpm",
+    "type": "sub-product",
+    "published": true,
+    "indexable": true,
+    "title": "High Speed Combi Lamination Machine | Manufacturer in India - MMW",
+    "description": "High Speed Combi Lamination Machines from Mohindra Mechanical Works in India support 400–450 MPM solventless lamination and solvent based operation at up to 150 MPM.",
+    "keywords": [
+      "450 MPM Combi Lamination Machine",
+      "High Speed Dual Head Laminator",
+      "Industrial High Speed Lamination Machine",
+      "High Speed Combi Lamination Machine Manufacturer",
+      "MMW Machine"
+    ],
+    "name": "High Speed Combi Lamination Machine",
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "href": "/"
+      },
+      {
+        "name": "Lamination Machine",
+        "href": "/products/"
+      },
+      {
+        "name": "Combi Lamination Machine",
+        "href": "/combi-lamination-machine-manufacturer/"
+      },
+      {
+        "name": "High Speed Combi Lamination Machine"
+      }
+    ],
+    "image": "/img/machine/high-speed-combi-lamination-machine.webp?v=5",
+    "dateModified": "2026-12-28"
+  },
+  {
+    "slug": "high-speed-registered-lamination-machine-india",
+    "type": "sub-product",
+    "published": true,
+    "indexable": true,
+    "title": "High Speed Registered Lamination Machine Manufacturer India | MMW",
+    "description": "High Speed Registered Lamination Machines from Mohindra Mechanical Works in India use Siemens servo drives and encoder feedback for controlled window film alignment.",
+    "keywords": [
+      "High Speed Window Lamination Machine",
+      "High Speed Servo Registered Laminator",
+      "Precision Film Registration Machine",
+      "High Speed Registered Solventless Lamination Machine",
+      "MMW Machine"
+    ],
+    "name": "High Speed Registered Lamination Machine",
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "href": "/"
+      },
+      {
+        "name": "Lamination Machine",
+        "href": "/products/"
+      },
+      {
+        "name": "Registered Lamination Machine",
+        "href": "/registered-lamination-machine-manufacturer/"
+      },
+      {
+        "name": "High Speed Registered Lamination Machine"
+      }
+    ],
+    "image": "/img/machine/high-speed-registered-lamination-machine.webp?v=5",
+    "dateModified": "2026-12-29"
+  },
+  {
+    "slug": "index",
+    "type": "home",
+    "published": true,
+    "indexable": true,
+    "title": "Solventless Lamination Machine Manufacturer in India | Mohindra",
+    "description": "Mohindra Mechanical Works manufactures Solventless, ECO Solventless, Combi and Registered Lamination Machines in India. Contact us at +91 9988440777.",
+    "keywords": [
+      "Solventless Lamination Machine Manufacturer",
+      "Lamination Machine Manufacturer in India",
+      "Solvent Free Lamination Machine",
+      "Combi Lamination Machine",
+      "Registered Lamination Machine",
+      "MMW Machine"
+    ],
+    "breadcrumbs": [],
+    "image": "/img/machine/mohindra-solventless-lamination-machine.webp?v=5",
+    "dateModified": "2026-12-29",
+    "ogDescription": "Manufacturer, Supplier and Exporter of Solventless, ECO Solventless, Registered and Combi Lamination Machines in India."
+  },
+  {
+    "slug": "industrial-registered-lamination-machine-manufacturer",
+    "type": "sub-product",
+    "published": true,
+    "indexable": true,
+    "title": "Industrial Registered Lamination Machine Manufacturer India | MMW",
+    "description": "Industrial Registered Lamination Machines by Mohindra Mechanical Works, India, feature motion control and solventless adhesives for metalized window film lamination.",
+    "keywords": [
+      "Industrial Window Registration Laminator",
+      "Industrial Metalized Film Lamination Machine",
+      "Flexible Packaging Registration Machine",
+      "Industrial Registered Lamination Machine Manufacturer",
+      "MMW Machine"
+    ],
+    "name": "Industrial Registered Lamination Machine",
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "href": "/"
+      },
+      {
+        "name": "Lamination Machine",
+        "href": "/products/"
+      },
+      {
+        "name": "Registered Lamination Machine",
+        "href": "/registered-lamination-machine-manufacturer/"
+      },
+      {
+        "name": "Industrial Registered Lamination Machine"
+      }
+    ],
+    "image": "/img/machine/industrial-registered-lamination-machine.webp?v=5",
+    "dateModified": "2026-12-29"
+  },
+  {
+    "slug": "mohindra-combi-lamination-machine-india",
+    "type": "sub-product",
+    "published": true,
+    "indexable": true,
+    "title": "Mohindra Combi Lamination Machine | Manufacturer & Supplier India",
+    "description": "Mohindra Mechanical Works manufactures Combi Lamination Machines in New Delhi, India, with two coating heads, Siemens automation and independent film bypass systems.",
+    "keywords": [
+      "MMW Combi Lamination Machine",
+      "Mohindra Dual Head Lamination Machine",
+      "Mohindra Flexible Packaging Lamination Machine",
+      "Mohindra Combi Laminator",
+      "MMW Machine"
+    ],
+    "name": "Mohindra Combi Lamination Machine",
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "href": "/"
+      },
+      {
+        "name": "Lamination Machine",
+        "href": "/products/"
+      },
+      {
+        "name": "Combi Lamination Machine",
+        "href": "/combi-lamination-machine-manufacturer/"
+      },
+      {
+        "name": "Mohindra Combi Lamination Machine"
+      }
+    ],
+    "image": "/img/machine/mohindra-combi-lamination-machine.webp?v=5",
+    "dateModified": "2026-12-28"
+  },
+  {
+    "slug": "mohindra-eco-solventless-lamination-machine-250-mpm",
+    "type": "sub-product",
+    "published": true,
+    "indexable": true,
+    "title": "Mohindra ECO Solventless Lamination Machine Manufacturer in India",
+    "description": "Mohindra ECO Solventless Lamination Machines are manufactured in New Delhi, India, with 200–250 MPM speed, three induction motors and two air brakes for web control.",
+    "keywords": [
+      "MMW ECO Solventless Lamination Machine",
+      "Mohindra 250 MPM Solventless Laminator",
+      "Mohindra ECO Lamination Machinery",
+      "Mohindra Economical Solventless Lamination Machine",
+      "MMW Machine"
+    ],
+    "name": "Mohindra ECO Solventless Lamination Machine",
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "href": "/"
+      },
+      {
+        "name": "Lamination Machine",
+        "href": "/products/"
+      },
+      {
+        "name": "ECO-Solventless Lamination Machine",
+        "href": "/eco-solventless-lamination-machine/"
+      },
+      {
+        "name": "Mohindra ECO Solventless Lamination Machine"
+      }
+    ],
+    "image": "/img/machine/mohindra-eco-solventless-lamination-machine.webp?v=5",
+    "dateModified": "2026-12-28"
+  },
+  {
+    "slug": "mohindra-registered-lamination-machine-india",
+    "type": "sub-product",
+    "published": true,
+    "indexable": true,
+    "title": "Mohindra Registered Lamination Machine: Manufacturer in New Delhi",
+    "description": "Mohindra Registered Lamination Machines are manufactured in New Delhi, India, for accurate metalized window film alignment with printed flexible packaging materials.",
+    "keywords": [
+      "MMW Registered Lamination Machine",
+      "Mohindra Window Lamination Machine",
+      "Mohindra Registered Solventless Laminator",
+      "Mohindra Metalized Film Lamination Machine",
+      "MMW Machine"
+    ],
+    "name": "Mohindra Registered Lamination Machine",
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "href": "/"
+      },
+      {
+        "name": "Lamination Machine",
+        "href": "/products/"
+      },
+      {
+        "name": "Registered Lamination Machine",
+        "href": "/registered-lamination-machine-manufacturer/"
+      },
+      {
+        "name": "Mohindra Registered Lamination Machine"
+      }
+    ],
+    "image": "/img/machine/mohindra-registered-lamination-machine.webp?v=5",
+    "dateModified": "2026-12-29"
+  },
+  {
+    "slug": "mohindra-solvent-free-lamination-machine-india",
+    "type": "sub-product",
+    "published": true,
+    "indexable": true,
+    "title": "Mohindra Solvent Free Lamination Machine: Made in New Delhi India",
+    "description": "Mohindra Solvent Free Lamination Machines are manufactured in New Delhi, India, with controlled adhesive application, film alignment and precise web tension control.",
+    "keywords": [
+      "Mohindra Solvent Free Laminator",
+      "MMW Solvent Free Lamination Machine",
+      "Mohindra Film Lamination Machine",
+      "Mohindra Solvent Free Packaging Machinery",
+      "MMW Machine"
+    ],
+    "name": "Mohindra Solvent Free Lamination Machine",
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "href": "/"
+      },
+      {
+        "name": "Lamination Machine",
+        "href": "/products/"
+      },
+      {
+        "name": "Solventless Lamination Machine",
+        "href": "/solventless-lamination-machine/"
+      },
+      {
+        "name": "Solvent Free Lamination Machine",
+        "href": "/solvent-free-lamination-machine/"
+      },
+      {
+        "name": "Mohindra Solvent Free Lamination Machine"
+      }
+    ],
+    "image": "/img/machine/mohindra-solvent-free-lamination-machine.webp?v=5",
+    "dateModified": "2026-12-28"
+  },
+  {
+    "slug": "mohindra-solventless-lamination-machine-450-mpm",
+    "type": "sub-product",
+    "published": true,
+    "indexable": true,
+    "title": "Mohindra Solventless Lamination Machine Manufacturer in New Delhi",
+    "description": "Mohindra Solventless Lamination Machines feature Siemens automation, in-house adhesive mixers and precision-engineered rollers for flexible packaging units in India.",
+    "keywords": [
+      "Mohindra High Speed Solventless Laminator",
+      "Mohindra Lamination Machinery",
+      "MMW Solventless Lamination Machine",
+      "Mohindra Flexible Packaging Lamination Machine",
+      "MMW Machine"
+    ],
+    "name": "Mohindra Solventless Lamination Machine",
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "href": "/"
+      },
+      {
+        "name": "Lamination Machine",
+        "href": "/products/"
+      },
+      {
+        "name": "Solventless Lamination Machine",
+        "href": "/solventless-lamination-machine/"
+      },
+      {
+        "name": "Solvent Free Lamination Machine",
+        "href": "/solvent-free-lamination-machine/"
+      },
+      {
+        "name": "Mohindra Solventless Lamination Machine"
+      }
+    ],
+    "image": "/img/machine/mohindra-solventless-lamination-machine.webp?v=5",
+    "dateModified": "2026-12-28"
+  },
+  {
+    "slug": "pan-masala-paper-lamination-machine-manufacturer",
+    "type": "sub-product",
+    "published": true,
+    "indexable": true,
+    "title": "Pan Masala Paper Lamination Machine | Manufacturer in India - MMW",
+    "description": "Explore Pan Masala Paper Lamination Machines from Mohindra Mechanical Works in New Delhi, India, for controlled adhesive application and flexible package lamination.",
+    "keywords": [
+      "Pan Masala Packaging Lamination Machine",
+      "Pan Masala Pouch Lamination Machine",
+      "Pan Masala Paper Laminator",
+      "Pan Masala Lamination Machine Manufacturer",
+      "MMW Machine"
+    ],
+    "name": "Pan Masala Paper Lamination Machine",
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "href": "/"
+      },
+      {
+        "name": "Lamination Machine",
+        "href": "/products/"
+      },
+      {
+        "name": "Solventless Lamination Machine",
+        "href": "/solventless-lamination-machine/"
+      },
+      {
+        "name": "Solvent Free Lamination Machine",
+        "href": "/solvent-free-lamination-machine/"
+      },
+      {
+        "name": "Pan Masala Paper Lamination Machine"
+      }
+    ],
+    "image": "/img/machine/pan-masala-paper-lamination-machine.webp?v=5",
+    "dateModified": "2026-12-28"
+  },
+  {
+    "slug": "privacy-policy",
+    "type": "page",
+    "published": true,
+    "indexable": true,
+    "title": "Privacy Policy | Mohindra Mechanical Works Official India Website",
+    "description": "Read the Mohindra Mechanical Works privacy policy to discover how personal information submitted through website forms and product enquiries is gathered and handled.",
+    "keywords": [
+      "Website Privacy Policy",
+      "Customer Data Privacy",
+      "Personal Information Protection",
+      "Mohindra Website Privacy"
+    ],
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "href": "/"
+      },
+      {
+        "name": "Privacy Policy"
+      }
+    ],
+    "image": "/img/machine/mohindra-solventless-lamination-machine.webp?v=5",
+    "dateModified": "2026-12-28"
+  },
+  {
+    "slug": "products",
+    "type": "collection",
+    "published": true,
+    "indexable": true,
+    "title": "Industrial Lamination Machines | Solventless, ECO, Combi & Registered",
+    "description": "Explore Solventless, ECO Solventless, Registered and Combi Lamination Machines manufactured by Mohindra Mechanical Works. Call +91 9988440777.",
+    "keywords": [
+      "Solventless Lamination Machine",
+      "ECO Solventless Lamination Machine",
+      "Combi Lamination Machine",
+      "Registered Lamination Machine"
+    ],
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "href": "/"
+      },
+      {
+        "name": "Lamination Machine"
+      }
+    ],
+    "image": "/img/machine/mohindra-solventless-lamination-machine.webp?v=5",
+    "dateModified": "2026-12-29"
+  },
+  {
+    "slug": "registered-lamination-machine-manufacturer",
+    "type": "main-product",
+    "published": true,
+    "indexable": true,
+    "title": "Registered Lamination Machine: Manufacturer and Supplier in India",
+    "description": "Mohindra Mechanical Works manufactures Registered Lamination Machines in New Delhi, India, for accurate metalized window film lamination using Siemens servo control.",
+    "keywords": [
+      "Registered Lamination Machine",
+      "Registered Solventless Lamination Machine",
+      "Window Registered Lamination Machine",
+      "Metalized Window Lamination Machine",
+      "Automatic Registered Lamination Machine",
+      "MMW Machine"
+    ],
+    "name": "Registered Lamination Machine",
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "href": "/"
+      },
+      {
+        "name": "Lamination Machine",
+        "href": "/products/"
+      },
+      {
+        "name": "Registered Lamination Machine"
+      }
+    ],
+    "image": "/img/machine/automatic-registered-lamination-machine.webp?v=5",
+    "dateModified": "2026-12-29"
+  },
+  {
+    "slug": "sitemap",
+    "type": "page",
+    "published": true,
+    "indexable": true,
+    "title": "Website Sitemap | Mohindra Mechanical Works & Lamination Machines",
+    "description": "Browse the Mohindra Mechanical Works website sitemap to find lamination machine categories, product pages, company information, contact details and website policies.",
+    "keywords": [
+      "Lamination Machine Website Sitemap",
+      "Mohindra Product Directory",
+      "Lamination Machine Categories",
+      "Industrial Machinery Website Navigation"
+    ],
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "href": "/"
+      },
+      {
+        "name": "Sitemap"
+      }
+    ],
+    "image": "/img/machine/mohindra-solventless-lamination-machine.webp?v=5",
+    "dateModified": "2026-12-28"
+  },
+  {
+    "slug": "solvent-based-and-solventless-combi-lamination-machine-india",
+    "type": "sub-product",
+    "published": true,
+    "indexable": true,
+    "title": "Solvent Based and Solventless Combi Lamination Machine from India",
+    "description": "Mohindra Mechanical Works manufactures Solvent Based and Solventless Combi Lamination Machines in India with separate coating heads and one process active at a time.",
+    "keywords": [
+      "Dual Head Lamination Machine",
+      "Combined Solventless and Solvent Based Laminator",
+      "Dual Process Lamination Machine",
+      "Two-in-One Industrial Lamination Machine",
+      "MMW Machine"
+    ],
+    "name": "Solvent Based and Solventless Combi Lamination Machine",
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "href": "/"
+      },
+      {
+        "name": "Lamination Machine",
+        "href": "/products/"
+      },
+      {
+        "name": "Combi Lamination Machine",
+        "href": "/combi-lamination-machine-manufacturer/"
+      },
+      {
+        "name": "Solvent Based and Solventless Combi Lamination Machine"
+      }
+    ],
+    "image": "/img/machine/solvent-based-and-solventless-combi-lamination-machine.webp?v=5",
+    "dateModified": "2026-12-28"
+  },
+  {
+    "slug": "solvent-based-combi-lamination-machine-150-mpm",
+    "type": "sub-product",
+    "published": true,
+    "indexable": true,
+    "title": "Solvent Based Combi Lamination Machine Manufacturer in India, MMW",
+    "description": "Solvent Based Combi Lamination Machines from Mohindra Mechanical Works in India feature a separate coating head and a hot air drying chamber for solvent evaporation.",
+    "keywords": [
+      "Solvent Based Combi Laminator",
+      "Hot Air Drying Lamination Machine",
+      "150 MPM Solvent Based Lamination Machine",
+      "Solvent Based Combi Lamination Machine Manufacturer",
+      "MMW Machine"
+    ],
+    "name": "Solvent Based Combi Lamination Machine",
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "href": "/"
+      },
+      {
+        "name": "Lamination Machine",
+        "href": "/products/"
+      },
+      {
+        "name": "Combi Lamination Machine",
+        "href": "/combi-lamination-machine-manufacturer/"
+      },
+      {
+        "name": "Solvent Based Combi Lamination Machine"
+      }
+    ],
+    "image": "/img/machine/solvent-based-combi-lamination-machine.webp?v=5",
+    "dateModified": "2026-12-28"
+  },
+  {
+    "slug": "solvent-free-lamination-machine-india",
+    "type": "sub-product",
+    "published": true,
+    "indexable": true,
+    "title": "Solvent Free Lamination Machine: Manufacturer & Supplier in India",
+    "description": "Mohindra Mechanical Works manufactures Solvent Free Lamination Machines in New Delhi, India, for flexible packaging with solvent-free adhesive and no hot air drying.",
+    "keywords": [
+      "Industrial Solvent Free Laminator",
+      "Solvent Free Film Lamination Machine",
+      "Solvent Free Packaging Machinery",
+      "Solvent Free Lamination Machine Manufacturer",
+      "MMW Machine"
+    ],
+    "name": "Solvent Free Lamination Machine",
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "href": "/"
+      },
+      {
+        "name": "Lamination Machine",
+        "href": "/products/"
+      },
+      {
+        "name": "Solventless Lamination Machine",
+        "href": "/solventless-lamination-machine/"
+      },
+      {
+        "name": "Solvent Free Lamination Machine",
+        "href": "/solvent-free-lamination-machine/"
+      },
+      {
+        "name": "Solvent Free Lamination Machine"
+      }
+    ],
+    "image": "/img/machine/solvent-free-lamination-machine.webp?v=5",
+    "dateModified": "2026-12-28"
+  },
+  {
+    "slug": "solvent-free-lamination-machine",
+    "type": "category-product",
+    "published": true,
+    "indexable": true,
+    "title": "Solvent Free Lamination Machine | Mohindra Mechanical Works",
+    "description": "Solvent free lamination machine for film-to-film, film-to-foil and paper laminates. No solvent in the adhesive and no solvent drying.",
+    "keywords": [
+      "Solvent Free Lamination Machine",
+      "Solvent Free Laminator",
+      "Solvent Free Adhesive Lamination Machine",
+      "Flexible Packaging Lamination Machine",
+      "MMW Machine"
+    ],
+    "name": "Solvent Free Lamination Machine",
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "href": "/"
+      },
+      {
+        "name": "Lamination Machine",
+        "href": "/products/"
+      },
+      {
+        "name": "Solventless Lamination Machine",
+        "href": "/solventless-lamination-machine/"
+      },
+      {
+        "name": "Solvent Free Lamination Machine"
+      }
+    ],
+    "image": "/img/machine/solvent-free-lamination-machine.webp?v=5",
+    "dateModified": "2026-12-28"
+  },
+  {
+    "slug": "solventless-combi-lamination-machine-india",
+    "type": "sub-product",
+    "published": true,
+    "indexable": true,
+    "title": "Solventless Combi Lamination Machine Manufacturer in India by MMW",
+    "description": "Mohindra Mechanical Works manufactures Solventless Combi Lamination Machines in India with solvent-free adhesive application, an in-house mixer and film bypass path.",
+    "keywords": [
+      "Solvent Free Combi Lamination Machine",
+      "Solventless Combi Laminator",
+      "Solventless Adhesive Lamination Machine",
+      "Solventless Combi Lamination Machine Manufacturer",
+      "MMW Machine"
+    ],
+    "name": "Solventless Combi Lamination Machine",
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "href": "/"
+      },
+      {
+        "name": "Lamination Machine",
+        "href": "/products/"
+      },
+      {
+        "name": "Combi Lamination Machine",
+        "href": "/combi-lamination-machine-manufacturer/"
+      },
+      {
+        "name": "Solventless Combi Lamination Machine"
+      }
+    ],
+    "image": "/img/machine/solventless-combi-lamination-machine.webp?v=5",
+    "dateModified": "2026-12-28"
+  },
+  {
+    "slug": "solventless-lamination-machine",
+    "type": "main-product",
+    "published": true,
+    "indexable": true,
+    "title": "Solventless Lamination Machine 450 MPM Manufacturer in India, MMW",
+    "description": "Mohindra Mechanical Works manufactures high-speed solventless lamination machines in New Delhi, India, with 400–450 MPM speed, Siemens automation and 3 servo motors.",
+    "keywords": [
+      "Solventless Lamination Machine",
+      "High Speed Solventless Lamination Machine",
+      "450 MPM Solventless Lamination Machine",
+      "Solvent Free Lamination Machine",
+      "Solventless Lamination Machine Manufacturer",
+      "MMW Machine"
+    ],
+    "name": "Solventless Lamination Machine",
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "href": "/"
+      },
+      {
+        "name": "Lamination Machine",
+        "href": "/products/"
+      },
+      {
+        "name": "Solventless Lamination Machine"
+      }
+    ],
+    "image": "/img/machine/mohindra-solventless-lamination-machine.webp?v=5",
+    "dateModified": "2026-12-28"
+  },
+  {
+    "slug": "term-condition",
+    "type": "page",
+    "published": true,
+    "indexable": true,
+    "title": "Terms and Conditions | Mohindra Mechanical Works Official Website",
+    "description": "Read the Mohindra Mechanical Works terms and conditions covering website use, product information, enquiry procedures and applicable terms for accessing our website.",
+    "keywords": [
+      "Website Terms of Use",
+      "Mohindra Terms of Service",
+      "Industrial Machinery Website Terms",
+      "Product Enquiry Terms"
+    ],
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "href": "/"
+      },
+      {
+        "name": "Terms & Conditions"
+      }
+    ],
+    "image": "/img/machine/mohindra-solventless-lamination-machine.webp?v=5",
+    "dateModified": "2026-12-28"
+  },
+  {
+    "slug": "thank-you",
+    "type": "page",
+    "published": true,
+    "indexable": false,
+    "title": "Thank You | Mohindra Mechanical Works",
+    "description": "Your enquiry has been sent to Mohindra Mechanical Works. Our team will contact you soon.",
+    "keywords": [],
+    "breadcrumbs": [],
+    "image": "/img/machine/mohindra-solventless-lamination-machine.webp?v=5",
+    "dateModified": "2026-12-28"
+  }
+]

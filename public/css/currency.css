@@ -1,0 +1,22 @@
+/* Country and currency choice: always in the same row as the machine price, on its right. Size and note go below. */
+.product-single-price:has(#lam-currency) { display: flex; flex-wrap: wrap; align-items: center; column-gap: 6px; }
+.product-single-price:has(#lam-currency) .lam-price { order: 1; flex: 1 1 0; min-width: 0; margin: 0; }
+.product-single-price:has(#lam-currency) .lam-price-size { order: 3; flex: 0 0 100%; margin-top: 8px; }
+#lam-currency, .lam-currency { display: contents; }
+.lam-currency select { order: 2; flex: none; height: 34px; width: 130px; padding: 0 24px 0 10px; border: 2px solid #c48126; border-radius: 6px; appearance: none; background: #0e0d0a url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8' fill='none' stroke='%23efc57a' stroke-width='2'%3E%3Cpath d='M1 1.5l5 5 5-5'/%3E%3C/svg%3E") no-repeat right 9px center / 10px; color: #fff; font-size: 13px; font-weight: 500; text-overflow: ellipsis; cursor: pointer; }
+.lam-currency select option { background: #fff; color: #0e0d0a; }
+.lam-currency select:hover { border-color: #efc57a; }
+.lam-currency select:focus-visible { border-color: #efc57a; outline: 2px solid #c48126; outline-offset: 1px; }
+.lam-currency select + select { width: 78px; }
+.lam-currency p { order: 4; flex: 0 0 100%; margin: 6px 0 0; font-size: 12px; line-height: 1.5; }
+@media (min-width: 992px) and (max-width: 1399px) {
+  .product-single-price:has(#lam-currency) .lam-price { font-size: 26px; }
+}
+@media (max-width: 575px) {
+  .product-single-price:has(#lam-currency) .lam-price { font-size: clamp(16px, 5vw, 24px); }
+  .lam-currency select { width: 88px; padding: 0 18px 0 7px; background-position: right 6px center; font-size: 12px; }
+  .lam-currency select + select { width: 62px; }
+}
+
+/* Machine gallery: give the small photos their final width before the slider starts, so the page does not jump */
+.product-single-image-slider:not(.swiper-initialized) .swiper-slide { width: calc((100% - 30px) / 4); margin-right: 10px; }

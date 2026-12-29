@@ -1,0 +1,20 @@
+/* Runs every check, writes reports/ and stops the build on a critical error. */
+import { checks } from './lib/audit.mjs';
+import { pages, readJson, site, urlOf, write } from './lib/registry.mjs';
+const res = Object.fromEntries(Object.entries(checks).map(([k, f]) => [k, f()]));
+const sum = (k) => Object.values(res).reduce((n, r) => n + r[k].length, 0);
+const pending = ['HTTPS certificate and redirects (http to https, without www to www)', 'Real 404 status for unknown addresses', 'sitemap-blogs.xml and /blog/ on the server (PHP; the domain must be added in the blog panel)', 'Enquiry form e-mail delivery', 'Sitemap submission in Google Search Console and Bing', 'Google Rich Results Test, PageSpeed Insights and indexing'];
+const total = { date: new Date().toISOString(), site: site.url, scope: 'Local check of the out folder. Nothing here was tested on the live website.', totalPages: res.missingPages.info.pages, indexablePages: res.missingPages.info.indexable, sitemapUrls: res.sitemap.info.totalPageUrls, criticalErrors: sum('errors'), warnings: sum('warnings') };
+const j = (f, o) => write(`reports/${f}`, JSON.stringify(o, null, 2) + '\n');
+j('seo-audit.json', { ...total, checks: res, pendingOnLiveServer: pending });
+j('sitemap-report.json', res.sitemap); j('broken-links.json', { links: res.links, assets: res.assets }); j('missing-pages.json', res.missingPages);
+j('duplicate-content.json', res.duplicates); j('schema-report.json', res.schema); j('hreflang-report.json', res.hreflang);
+j('route-inventory.json', pages.map(({ slug, type, title, indexable, dateModified }) => ({ url: urlOf(slug), type, title, indexable, dateModified })));
+const rates = readJson('src/data/exchange-rates.json');
+j('country-currency-coverage.json', { ...res.data.info, rows: readJson('src/data/countries.json').map((c) => ({ country: c.name, code: c.alpha2, currency: c.currency, inrTo: rates.rates[c.currency] ?? null })) });
+j('translation-coverage.json', readJson('src/data/languages.json').map((l) => ({ language: l.name, code: l.code, publishedPages: l.published ? pages.length : 0, of: pages.length })));
+const h = (s) => String(s).replace(/[&<>]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;' })[c]);
+write('reports/seo-audit.html', `<!DOCTYPE html><html lang="en"><meta charset="utf-8"><title>SEO audit</title><style>body{font:15px/1.5 system-ui;max-width:1000px;margin:30px auto;padding:0 16px}td,th{border:1px solid #ccc;padding:6px 10px;text-align:left;vertical-align:top}table{border-collapse:collapse;width:100%}.e{color:#b00020}.w{color:#8a5a00}li{overflow-wrap:anywhere}</style><h1>SEO audit</h1><table>${Object.entries(total).map(([k, v]) => `<tr><th>${h(k)}<td>${h(v)}`).join('')}</table>${Object.entries(res).map(([k, r]) => `<h2>${h(k)}: ${r.errors.length} errors, ${r.warnings.length} warnings</h2><ul>${r.errors.map((x) => `<li class="e">${h(x)}`).join('')}${r.warnings.map((x) => `<li class="w">${h(x)}`).join('')}</ul>`).join('')}<h2>Still to check on the live server</h2><ul>${pending.map((x) => `<li>${h(x)}`).join('')}</ul></html>\n`);
+console.log(`SEO audit: ${total.totalPages} pages, ${total.indexablePages} indexable, ${total.sitemapUrls} in sitemaps, ${total.criticalErrors} errors, ${total.warnings} warnings`);
+for (const [k, r] of Object.entries(res)) r.errors.forEach((e) => console.log(`  ERROR ${k}: ${e}`));
+if (total.criticalErrors) process.exit(1);

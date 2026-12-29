@@ -1,0 +1,17 @@
+node_modules/
+.next/
+out/
+.env
+.env.local
+*.tsbuildinfo
+next-env.d.ts
+enquiries/
+
+# Private: real e-mail addresses and key. Copies without them are in examples/
+public/mail-config.php
+scripts/google-mail-relay.gs
+
+# Backups and upload files
+video-originals/
+*.zip
+*.log

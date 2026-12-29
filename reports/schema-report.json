@@ -1,0 +1,42 @@
+{
+  "errors": [],
+  "warnings": [],
+  "info": {
+    "productsWithoutPrice": [
+      "automatic-combi-lamination-machine-manufacturer/index.html",
+      "automatic-eco-solventless-lamination-machine-250-mpm/index.html",
+      "automatic-free-solventless-lamination-machine-india/index.html",
+      "automatic-registered-lamination-machine-india/index.html",
+      "automatic-solventless-lamination-machine-450-mpm/index.html",
+      "compact-eco-solventless-lamination-machine-250-mpm/index.html",
+      "eco-solvent-free-lamination-machine-india/index.html",
+      "gutkha-paper-lamination-machine-manufacturer/index.html",
+      "high-speed-combi-lamination-machine-450-mpm/index.html",
+      "high-speed-registered-lamination-machine-india/index.html",
+      "industrial-registered-lamination-machine-manufacturer/index.html",
+      "mohindra-combi-lamination-machine-india/index.html",
+      "mohindra-eco-solventless-lamination-machine-250-mpm/index.html",
+      "mohindra-registered-lamination-machine-india/index.html",
+      "mohindra-solvent-free-lamination-machine-india/index.html",
+      "mohindra-solventless-lamination-machine-450-mpm/index.html",
+      "pan-masala-paper-lamination-machine-manufacturer/index.html",
+      "solvent-based-and-solventless-combi-lamination-machine-india/index.html",
+      "solvent-based-combi-lamination-machine-150-mpm/index.html",
+      "solvent-free-lamination-machine/index.html",
+      "solvent-free-lamination-machine-india/index.html",
+      "solventless-combi-lamination-machine-india/index.html"
+    ],
+    "types": {
+      "AboutPage": 1,
+      "Organization": 34,
+      "BreadcrumbList": 33,
+      "WebSite": 34,
+      "WebPage": 31,
+      "Product": 26,
+      "ContactPage": 1,
+      "ItemList": 2,
+      "CollectionPage": 1
+    },
+    "note": "Valid structure only. Google shows Product rich results only with a price, review or rating, so quotation-only machines are not eligible."
+  }
+}

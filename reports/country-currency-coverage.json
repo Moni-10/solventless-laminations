@@ -1,0 +1,1177 @@
+{
+  "countries": 195,
+  "currencies": 144,
+  "rateDate": "2026-12-27",
+  "rows": [
+    {
+      "country": "India",
+      "code": "IN",
+      "currency": "INR",
+      "inrTo": 1
+    },
+    {
+      "country": "China",
+      "code": "CN",
+      "currency": "CNY",
+      "inrTo": 0.07192298
+    },
+    {
+      "country": "United States",
+      "code": "US",
+      "currency": "USD",
+      "inrTo": 0.010763011
+    },
+    {
+      "country": "Indonesia",
+      "code": "ID",
+      "currency": "IDR",
+      "inrTo": 198.30552568
+    },
+    {
+      "country": "Pakistan",
+      "code": "PK",
+      "currency": "PKR",
+      "inrTo": 2.97059687
+    },
+    {
+      "country": "Nigeria",
+      "code": "NG",
+      "currency": "NGN",
+      "inrTo": 15.02555986
+    },
+    {
+      "country": "Brazil",
+      "code": "BR",
+      "currency": "BRL",
+      "inrTo": 0.060811738
+    },
+    {
+      "country": "Bangladesh",
+      "code": "BD",
+      "currency": "BDT",
+      "inrTo": 1.34757046
+    },
+    {
+      "country": "Russia",
+      "code": "RU",
+      "currency": "RUB",
+      "inrTo": 0.88127851
+    },
+    {
+      "country": "Ethiopia",
+      "code": "ET",
+      "currency": "ETB",
+      "inrTo": 1.73745358
+    },
+    {
+      "country": "Mexico",
+      "code": "MX",
+      "currency": "MXN",
+      "inrTo": 0.21363498
+    },
+    {
+      "country": "Japan",
+      "code": "JP",
+      "currency": "JPY",
+      "inrTo": 1.74271114
+    },
+    {
+      "country": "Egypt",
+      "code": "EG",
+      "currency": "EGP",
+      "inrTo": 0.57985166
+    },
+    {
+      "country": "Philippines",
+      "code": "PH",
+      "currency": "PHP",
+      "inrTo": 0.68994121
+    },
+    {
+      "country": "Democratic Republic of the Congo",
+      "code": "CD",
+      "currency": "CDF",
+      "inrTo": 24.47089262
+    },
+    {
+      "country": "Vietnam",
+      "code": "VN",
+      "currency": "VND",
+      "inrTo": 279.37898657
+    },
+    {
+      "country": "Iran",
+      "code": "IR",
+      "currency": "IRR",
+      "inrTo": 21841.78997817
+    },
+    {
+      "country": "Turkey (Türkiye)",
+      "code": "TR",
+      "currency": "TRY",
+      "inrTo": 0.55565976
+    },
+    {
+      "country": "Germany",
+      "code": "DE",
+      "currency": "EUR",
+      "inrTo": 0.010035047
+    },
+    {
+      "country": "Tanzania",
+      "code": "TZ",
+      "currency": "TZS",
+      "inrTo": 29.99323639
+    },
+    {
+      "country": "Thailand",
+      "code": "TH",
+      "currency": "THB",
+      "inrTo": 0.36530552
+    },
+    {
+      "country": "United Kingdom",
+      "code": "GB",
+      "currency": "GBP",
+      "inrTo": 0.008409976
+    },
+    {
+      "country": "France",
+      "code": "FR",
+      "currency": "EUR",
+      "inrTo": 0.010035047
+    },
+    {
+      "country": "South Africa",
+      "code": "ZA",
+      "currency": "ZAR",
+      "inrTo": 0.19070121
+    },
+    {
+      "country": "Italy",
+      "code": "IT",
+      "currency": "EUR",
+      "inrTo": 0.010035047
+    },
+    {
+      "country": "Kenya",
+      "code": "KE",
+      "currency": "KES",
+      "inrTo": 1.40004375
+    },
+    {
+      "country": "Myanmar",
+      "code": "MM",
+      "currency": "MMK",
+      "inrTo": 22.60250226
+    },
+    {
+      "country": "Colombia",
+      "code": "CO",
+      "currency": "COP",
+      "inrTo": 36.47217175
+    },
+    {
+      "country": "Sudan",
+      "code": "SD",
+      "currency": "SDG",
+      "inrTo": 6.45968769
+    },
+    {
+      "country": "Uganda",
+      "code": "UG",
+      "currency": "UGX",
+      "inrTo": 46.53535144
+    },
+    {
+      "country": "South Korea",
+      "code": "KR",
+      "currency": "KRW",
+      "inrTo": 14.35554201
+    },
+    {
+      "country": "Algeria",
+      "code": "DZ",
+      "currency": "DZD",
+      "inrTo": 1.50814969
+    },
+    {
+      "country": "Iraq",
+      "code": "IQ",
+      "currency": "IQD",
+      "inrTo": 16.27629249
+    },
+    {
+      "country": "Spain",
+      "code": "ES",
+      "currency": "EUR",
+      "inrTo": 0.010035047
+    },
+    {
+      "country": "Argentina",
+      "code": "AR",
+      "currency": "ARS",
+      "inrTo": 17.53595366
+    },
+    {
+      "country": "Afghanistan",
+      "code": "AF",
+      "currency": "AFN",
+      "inrTo": 0.72270654
+    },
+    {
+      "country": "Yemen",
+      "code": "YE",
+      "currency": "YER",
+      "inrTo": 2.54548421
+    },
+    {
+      "country": "Canada",
+      "code": "CA",
+      "currency": "CAD",
+      "inrTo": 0.015440217
+    },
+    {
+      "country": "Angola",
+      "code": "AO",
+      "currency": "AOA",
+      "inrTo": 9.93464678
+    },
+    {
+      "country": "Ukraine",
+      "code": "UA",
+      "currency": "UAH",
+      "inrTo": 0.48398923
+    },
+    {
+      "country": "Morocco",
+      "code": "MA",
+      "currency": "MAD",
+      "inrTo": 0.11077459
+    },
+    {
+      "country": "Poland",
+      "code": "PL",
+      "currency": "PLN",
+      "inrTo": 0.044530712
+    },
+    {
+      "country": "Uzbekistan",
+      "code": "UZ",
+      "currency": "UZS",
+      "inrTo": 131.00725015
+    },
+    {
+      "country": "Mozambique",
+      "code": "MZ",
+      "currency": "MZN",
+      "inrTo": 0.68694216
+    },
+    {
+      "country": "Malaysia",
+      "code": "MY",
+      "currency": "MYR",
+      "inrTo": 0.044767625
+    },
+    {
+      "country": "Ghana",
+      "code": "GH",
+      "currency": "GHS",
+      "inrTo": 0.12866515
+    },
+    {
+      "country": "Saudi Arabia",
+      "code": "SA",
+      "currency": "SAR",
+      "inrTo": 0.040361291
+    },
+    {
+      "country": "Peru",
+      "code": "PE",
+      "currency": "PEN",
+      "inrTo": 0.037583742
+    },
+    {
+      "country": "Madagascar",
+      "code": "MG",
+      "currency": "MGA",
+      "inrTo": 49.8868697
+    },
+    {
+      "country": "Côte d'Ivoire",
+      "code": "CI",
+      "currency": "XOF",
+      "inrTo": 6.58255928
+    },
+    {
+      "country": "Cameroon",
+      "code": "CM",
+      "currency": "XAF",
+      "inrTo": 6.58255928
+    },
+    {
+      "country": "Nepal",
+      "code": "NP",
+      "currency": "NPR",
+      "inrTo": 1.60075
+    },
+    {
+      "country": "Niger",
+      "code": "NE",
+      "currency": "XOF",
+      "inrTo": 6.58255928
+    },
+    {
+      "country": "Venezuela",
+      "code": "VE",
+      "currency": "VES",
+      "inrTo": 10.18786553
+    },
+    {
+      "country": "Australia",
+      "code": "AU",
+      "currency": "AUD",
+      "inrTo": 0.016508633
+    },
+    {
+      "country": "North Korea",
+      "code": "KP",
+      "currency": "KPW",
+      "inrTo": 9.67243741
+    },
+    {
+      "country": "Syria",
+      "code": "SY",
+      "currency": "SYP",
+      "inrTo": 139.73442849
+    },
+    {
+      "country": "Mali",
+      "code": "ML",
+      "currency": "XOF",
+      "inrTo": 6.58255928
+    },
+    {
+      "country": "Burkina Faso",
+      "code": "BF",
+      "currency": "XOF",
+      "inrTo": 6.58255928
+    },
+    {
+      "country": "Sri Lanka",
+      "code": "LK",
+      "currency": "LKR",
+      "inrTo": 3.58358709
+    },
+    {
+      "country": "Malawi",
+      "code": "MW",
+      "currency": "MWK",
+      "inrTo": 18.65777447
+    },
+    {
+      "country": "Zambia",
+      "code": "ZM",
+      "currency": "ZMW",
+      "inrTo": 0.24539558
+    },
+    {
+      "country": "Chad",
+      "code": "TD",
+      "currency": "XAF",
+      "inrTo": 6.58255928
+    },
+    {
+      "country": "Kazakhstan",
+      "code": "KZ",
+      "currency": "KZT",
+      "inrTo": 4.91031372
+    },
+    {
+      "country": "Somalia",
+      "code": "SO",
+      "currency": "SOS",
+      "inrTo": 5.96371189
+    },
+    {
+      "country": "Chile",
+      "code": "CL",
+      "currency": "CLP",
+      "inrTo": 10.90668117
+    },
+    {
+      "country": "Senegal",
+      "code": "SN",
+      "currency": "XOF",
+      "inrTo": 6.58255928
+    },
+    {
+      "country": "Guatemala",
+      "code": "GT",
+      "currency": "GTQ",
+      "inrTo": 0.082360882
+    },
+    {
+      "country": "Romania",
+      "code": "RO",
+      "currency": "RON",
+      "inrTo": 0.053776236
+    },
+    {
+      "country": "Netherlands",
+      "code": "NL",
+      "currency": "EUR",
+      "inrTo": 0.010035047
+    },
+    {
+      "country": "Ecuador",
+      "code": "EC",
+      "currency": "USD",
+      "inrTo": 0.010763011
+    },
+    {
+      "country": "Cambodia",
+      "code": "KH",
+      "currency": "KHR",
+      "inrTo": 43.88459151
+    },
+    {
+      "country": "Zimbabwe",
+      "code": "ZW",
+      "currency": "USD",
+      "inrTo": 0.010763011
+    },
+    {
+      "country": "Guinea",
+      "code": "GN",
+      "currency": "GNF",
+      "inrTo": 96.76439566
+    },
+    {
+      "country": "Benin",
+      "code": "BJ",
+      "currency": "XOF",
+      "inrTo": 6.58255928
+    },
+    {
+      "country": "Rwanda",
+      "code": "RW",
+      "currency": "RWF",
+      "inrTo": 15.92623817
+    },
+    {
+      "country": "Burundi",
+      "code": "BI",
+      "currency": "BIF",
+      "inrTo": 32.3789978
+    },
+    {
+      "country": "Bolivia",
+      "code": "BO",
+      "currency": "BOB",
+      "inrTo": 0.12569173
+    },
+    {
+      "country": "South Sudan",
+      "code": "SS",
+      "currency": "SSP",
+      "inrTo": 65.1118908
+    },
+    {
+      "country": "Tunisia",
+      "code": "TN",
+      "currency": "TND",
+      "inrTo": 0.033322924
+    },
+    {
+      "country": "Haiti",
+      "code": "HT",
+      "currency": "HTG",
+      "inrTo": 1.43099008
+    },
+    {
+      "country": "Belgium",
+      "code": "BE",
+      "currency": "EUR",
+      "inrTo": 0.010035047
+    },
+    {
+      "country": "Dominican Republic",
+      "code": "DO",
+      "currency": "DOP",
+      "inrTo": 0.65248548
+    },
+    {
+      "country": "Jordan",
+      "code": "JO",
+      "currency": "JOD",
+      "inrTo": 0.0076309748
+    },
+    {
+      "country": "United Arab Emirates",
+      "code": "AE",
+      "currency": "AED",
+      "inrTo": 0.039527158
+    },
+    {
+      "country": "Honduras",
+      "code": "HN",
+      "currency": "HNL",
+      "inrTo": 0.289162
+    },
+    {
+      "country": "Tajikistan",
+      "code": "TJ",
+      "currency": "TJS",
+      "inrTo": 0.099579137
+    },
+    {
+      "country": "Papua New Guinea",
+      "code": "PG",
+      "currency": "PGK",
+      "inrTo": 0.04881092
+    },
+    {
+      "country": "Cuba",
+      "code": "CU",
+      "currency": "CUC",
+      "inrTo": 0.010747144
+    },
+    {
+      "country": "Sweden",
+      "code": "SE",
+      "currency": "SEK",
+      "inrTo": 0.11290622
+    },
+    {
+      "country": "Czech Republic (Czechia)",
+      "code": "CZ",
+      "currency": "CZK",
+      "inrTo": 0.24592837
+    },
+    {
+      "country": "Azerbaijan",
+      "code": "AZ",
+      "currency": "AZN",
+      "inrTo": 0.018297118
+    },
+    {
+      "country": "Portugal",
+      "code": "PT",
+      "currency": "EUR",
+      "inrTo": 0.010035047
+    },
+    {
+      "country": "Togo",
+      "code": "TG",
+      "currency": "XOF",
+      "inrTo": 6.58255928
+    },
+    {
+      "country": "Greece",
+      "code": "GR",
+      "currency": "EUR",
+      "inrTo": 0.010035047
+    },
+    {
+      "country": "Israel",
+      "code": "IL",
+      "currency": "ILS",
+      "inrTo": 0.035721101
+    },
+    {
+      "country": "Hungary",
+      "code": "HU",
+      "currency": "HUF",
+      "inrTo": 3.68471371
+    },
+    {
+      "country": "Austria",
+      "code": "AT",
+      "currency": "EUR",
+      "inrTo": 0.010035047
+    },
+    {
+      "country": "Switzerland",
+      "code": "CH",
+      "currency": "CHF",
+      "inrTo": 0.0092741086
+    },
+    {
+      "country": "Sierra Leone",
+      "code": "SL",
+      "currency": "SLL",
+      "inrTo": 255.02953635
+    },
+    {
+      "country": "Belarus",
+      "code": "BY",
+      "currency": "BYN",
+      "inrTo": 0.032273664
+    },
+    {
+      "country": "Laos",
+      "code": "LA",
+      "currency": "LAK",
+      "inrTo": 243.1996754
+    },
+    {
+      "country": "Turkmenistan",
+      "code": "TM",
+      "currency": "TMT",
+      "inrTo": 0.03768675
+    },
+    {
+      "country": "Libya",
+      "code": "LY",
+      "currency": "LYD",
+      "inrTo": 0.070353264
+    },
+    {
+      "country": "Kyrgyzstan",
+      "code": "KG",
+      "currency": "KGS",
+      "inrTo": 0.9413173
+    },
+    {
+      "country": "Nicaragua",
+      "code": "NI",
+      "currency": "NIO",
+      "inrTo": 0.39430721
+    },
+    {
+      "country": "Paraguay",
+      "code": "PY",
+      "currency": "PYG",
+      "inrTo": 66.72098522
+    },
+    {
+      "country": "Bulgaria",
+      "code": "BG",
+      "currency": "EUR",
+      "inrTo": 0.010035047
+    },
+    {
+      "country": "Serbia",
+      "code": "RS",
+      "currency": "RSD",
+      "inrTo": 1.18340887
+    },
+    {
+      "country": "Republic of the Congo",
+      "code": "CG",
+      "currency": "XAF",
+      "inrTo": 6.58255928
+    },
+    {
+      "country": "El Salvador",
+      "code": "SV",
+      "currency": "USD",
+      "inrTo": 0.010763011
+    },
+    {
+      "country": "Denmark",
+      "code": "DK",
+      "currency": "DKK",
+      "inrTo": 0.075164329
+    },
+    {
+      "country": "Singapore",
+      "code": "SG",
+      "currency": "SGD",
+      "inrTo": 0.013981919
+    },
+    {
+      "country": "Lebanon",
+      "code": "LB",
+      "currency": "LBP",
+      "inrTo": 970.34708814
+    },
+    {
+      "country": "Liberia",
+      "code": "LR",
+      "currency": "LRD",
+      "inrTo": 1.73594125
+    },
+    {
+      "country": "Central African Republic",
+      "code": "CF",
+      "currency": "XAF",
+      "inrTo": 6.58255928
+    },
+    {
+      "country": "State of Palestine",
+      "code": "PS",
+      "currency": "ILS",
+      "inrTo": 0.035721101
+    },
+    {
+      "country": "Oman",
+      "code": "OM",
+      "currency": "OMR",
+      "inrTo": 0.0041431039
+    },
+    {
+      "country": "Norway",
+      "code": "NO",
+      "currency": "NOK",
+      "inrTo": 0.10713475
+    },
+    {
+      "country": "Finland",
+      "code": "FI",
+      "currency": "EUR",
+      "inrTo": 0.010035047
+    },
+    {
+      "country": "Mauritania",
+      "code": "MR",
+      "currency": "MRU",
+      "inrTo": 0.44232628
+    },
+    {
+      "country": "Slovakia",
+      "code": "SK",
+      "currency": "EUR",
+      "inrTo": 0.010035047
+    },
+    {
+      "country": "Ireland",
+      "code": "IE",
+      "currency": "EUR",
+      "inrTo": 0.010035047
+    },
+    {
+      "country": "New Zealand",
+      "code": "NZ",
+      "currency": "NZD",
+      "inrTo": 0.019956523
+    },
+    {
+      "country": "Costa Rica",
+      "code": "CR",
+      "currency": "CRC",
+      "inrTo": 4.82522237
+    },
+    {
+      "country": "Kuwait",
+      "code": "KW",
+      "currency": "KWD",
+      "inrTo": 0.0033633281
+    },
+    {
+      "country": "Panama",
+      "code": "PA",
+      "currency": "USD",
+      "inrTo": 0.010763011
+    },
+    {
+      "country": "Croatia",
+      "code": "HR",
+      "currency": "EUR",
+      "inrTo": 0.010035047
+    },
+    {
+      "country": "Georgia",
+      "code": "GE",
+      "currency": "GEL",
+      "inrTo": 0.027833442
+    },
+    {
+      "country": "Eritrea",
+      "code": "ER",
+      "currency": "ERN",
+      "inrTo": 0.16144516
+    },
+    {
+      "country": "Mongolia",
+      "code": "MN",
+      "currency": "MNT",
+      "inrTo": 39.03056674
+    },
+    {
+      "country": "Uruguay",
+      "code": "UY",
+      "currency": "UYU",
+      "inrTo": 0.4451512
+    },
+    {
+      "country": "Qatar",
+      "code": "QA",
+      "currency": "QAR",
+      "inrTo": 0.03917736
+    },
+    {
+      "country": "Namibia",
+      "code": "NA",
+      "currency": "NAD",
+      "inrTo": 0.19070121
+    },
+    {
+      "country": "Bosnia and Herzegovina",
+      "code": "BA",
+      "currency": "BAM",
+      "inrTo": 0.019626846
+    },
+    {
+      "country": "Moldova",
+      "code": "MD",
+      "currency": "MDL",
+      "inrTo": 0.20194843
+    },
+    {
+      "country": "Armenia",
+      "code": "AM",
+      "currency": "AMD",
+      "inrTo": 3.84299613
+    },
+    {
+      "country": "Gambia",
+      "code": "GM",
+      "currency": "GMD",
+      "inrTo": 0.80988108
+    },
+    {
+      "country": "Jamaica",
+      "code": "JM",
+      "currency": "JMD",
+      "inrTo": 1.7040115
+    },
+    {
+      "country": "Lithuania",
+      "code": "LT",
+      "currency": "EUR",
+      "inrTo": 0.010035047
+    },
+    {
+      "country": "Albania",
+      "code": "AL",
+      "currency": "ALL",
+      "inrTo": 0.90028837
+    },
+    {
+      "country": "Gabon",
+      "code": "GA",
+      "currency": "XAF",
+      "inrTo": 6.58255928
+    },
+    {
+      "country": "Botswana",
+      "code": "BW",
+      "currency": "BWP",
+      "inrTo": 0.15566437
+    },
+    {
+      "country": "Lesotho",
+      "code": "LS",
+      "currency": "LSL",
+      "inrTo": 0.19070121
+    },
+    {
+      "country": "Guinea-Bissau",
+      "code": "GW",
+      "currency": "XOF",
+      "inrTo": 6.58255928
+    },
+    {
+      "country": "Slovenia",
+      "code": "SI",
+      "currency": "EUR",
+      "inrTo": 0.010035047
+    },
+    {
+      "country": "Equatorial Guinea",
+      "code": "GQ",
+      "currency": "XAF",
+      "inrTo": 6.58255928
+    },
+    {
+      "country": "Latvia",
+      "code": "LV",
+      "currency": "EUR",
+      "inrTo": 0.010035047
+    },
+    {
+      "country": "North Macedonia",
+      "code": "MK",
+      "currency": "MKD",
+      "inrTo": 0.61804209
+    },
+    {
+      "country": "Bahrain",
+      "code": "BH",
+      "currency": "BHD",
+      "inrTo": 0.0040468921
+    },
+    {
+      "country": "Trinidad and Tobago",
+      "code": "TT",
+      "currency": "TTD",
+      "inrTo": 0.072780865
+    },
+    {
+      "country": "Timor-Leste",
+      "code": "TL",
+      "currency": "USD",
+      "inrTo": 0.010763011
+    },
+    {
+      "country": "Cyprus",
+      "code": "CY",
+      "currency": "EUR",
+      "inrTo": 0.010035047
+    },
+    {
+      "country": "Estonia",
+      "code": "EE",
+      "currency": "EUR",
+      "inrTo": 0.010035047
+    },
+    {
+      "country": "Eswatini",
+      "code": "SZ",
+      "currency": "SZL",
+      "inrTo": 0.19070121
+    },
+    {
+      "country": "Mauritius",
+      "code": "MU",
+      "currency": "MUR",
+      "inrTo": 0.51047624
+    },
+    {
+      "country": "Djibouti",
+      "code": "DJ",
+      "currency": "DJF",
+      "inrTo": 1.91935544
+    },
+    {
+      "country": "Fiji",
+      "code": "FJ",
+      "currency": "FJD",
+      "inrTo": 0.024951601
+    },
+    {
+      "country": "Comoros",
+      "code": "KM",
+      "currency": "KMF",
+      "inrTo": 4.93691946
+    },
+    {
+      "country": "Solomon Islands",
+      "code": "SB",
+      "currency": "SBD",
+      "inrTo": 0.088267471
+    },
+    {
+      "country": "Guyana",
+      "code": "GY",
+      "currency": "GYD",
+      "inrTo": 2.24994854
+    },
+    {
+      "country": "Bhutan",
+      "code": "BT",
+      "currency": "BTN",
+      "inrTo": 1
+    },
+    {
+      "country": "Luxembourg",
+      "code": "LU",
+      "currency": "EUR",
+      "inrTo": 0.010035047
+    },
+    {
+      "country": "Suriname",
+      "code": "SR",
+      "currency": "SRD",
+      "inrTo": 0.4027838
+    },
+    {
+      "country": "Montenegro",
+      "code": "ME",
+      "currency": "EUR",
+      "inrTo": 0.010035047
+    },
+    {
+      "country": "Malta",
+      "code": "MT",
+      "currency": "EUR",
+      "inrTo": 0.010035047
+    },
+    {
+      "country": "Maldives",
+      "code": "MV",
+      "currency": "MVR",
+      "inrTo": 0.16625125
+    },
+    {
+      "country": "Cabo Verde",
+      "code": "CV",
+      "currency": "CVE",
+      "inrTo": 1.10656463
+    },
+    {
+      "country": "Brunei",
+      "code": "BN",
+      "currency": "BND",
+      "inrTo": 0.013981919
+    },
+    {
+      "country": "Belize",
+      "code": "BZ",
+      "currency": "BZD",
+      "inrTo": 0.02170952
+    },
+    {
+      "country": "Bahamas",
+      "code": "BS",
+      "currency": "BSD",
+      "inrTo": 0.010763011
+    },
+    {
+      "country": "Iceland",
+      "code": "IS",
+      "currency": "ISK",
+      "inrTo": 1.3658414
+    },
+    {
+      "country": "Vanuatu",
+      "code": "VU",
+      "currency": "VUV",
+      "inrTo": 1.32798357
+    },
+    {
+      "country": "Barbados",
+      "code": "BB",
+      "currency": "BBD",
+      "inrTo": 0.021526022
+    },
+    {
+      "country": "São Tomé and Príncipe",
+      "code": "ST",
+      "currency": "STN",
+      "inrTo": 0.24649172
+    },
+    {
+      "country": "Samoa",
+      "code": "WS",
+      "currency": "WST",
+      "inrTo": 0.030681197
+    },
+    {
+      "country": "Saint Lucia",
+      "code": "LC",
+      "currency": "XCD",
+      "inrTo": 0.029067173
+    },
+    {
+      "country": "Kiribati",
+      "code": "KI",
+      "currency": "AUD",
+      "inrTo": 0.016508633
+    },
+    {
+      "country": "Seychelles",
+      "code": "SC",
+      "currency": "SCR",
+      "inrTo": 0.15969451
+    },
+    {
+      "country": "Grenada",
+      "code": "GD",
+      "currency": "XCD",
+      "inrTo": 0.029067173
+    },
+    {
+      "country": "Micronesia",
+      "code": "FM",
+      "currency": "USD",
+      "inrTo": 0.010763011
+    },
+    {
+      "country": "Tonga",
+      "code": "TO",
+      "currency": "TOP",
+      "inrTo": 0.026663193
+    },
+    {
+      "country": "Saint Vincent and the Grenadines",
+      "code": "VC",
+      "currency": "XCD",
+      "inrTo": 0.029067173
+    },
+    {
+      "country": "Antigua and Barbuda",
+      "code": "AG",
+      "currency": "XCD",
+      "inrTo": 0.029067173
+    },
+    {
+      "country": "Andorra",
+      "code": "AD",
+      "currency": "EUR",
+      "inrTo": 0.010035047
+    },
+    {
+      "country": "Dominica",
+      "code": "DM",
+      "currency": "XCD",
+      "inrTo": 0.029067173
+    },
+    {
+      "country": "Saint Kitts and Nevis",
+      "code": "KN",
+      "currency": "XCD",
+      "inrTo": 0.029067173
+    },
+    {
+      "country": "Liechtenstein",
+      "code": "LI",
+      "currency": "CHF",
+      "inrTo": 0.0092741086
+    },
+    {
+      "country": "Monaco",
+      "code": "MC",
+      "currency": "EUR",
+      "inrTo": 0.010035047
+    },
+    {
+      "country": "Marshall Islands",
+      "code": "MH",
+      "currency": "USD",
+      "inrTo": 0.010763011
+    },
+    {
+      "country": "San Marino",
+      "code": "SM",
+      "currency": "EUR",
+      "inrTo": 0.010035047
+    },
+    {
+      "country": "Palau",
+      "code": "PW",
+      "currency": "USD",
+      "inrTo": 0.010763011
+    },
+    {
+      "country": "Nauru (Naoero)",
+      "code": "NR",
+      "currency": "AUD",
+      "inrTo": 0.016508633
+    },
+    {
+      "country": "Tuvalu",
+      "code": "TV",
+      "currency": "AUD",
+      "inrTo": 0.016508633
+    },
+    {
+      "country": "Holy See (Vatican City)",
+      "code": "VA",
+      "currency": "EUR",
+      "inrTo": 0.010035047
+    }
+  ]
+}

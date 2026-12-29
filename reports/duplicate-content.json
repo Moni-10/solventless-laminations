@@ -1,0 +1,80 @@
+{
+  "errors": [],
+  "warnings": [
+    "high-speed-registered-lamination-machine-india/index.html and mohindra-registered-lamination-machine-india/index.html share 54% of their text",
+    "mohindra-combi-lamination-machine-india/index.html and solvent-based-and-solventless-combi-lamination-machine-india/index.html share 54% of their text",
+    "mohindra-combi-lamination-machine-india/index.html and solventless-combi-lamination-machine-india/index.html share 54% of their text",
+    "solvent-based-and-solventless-combi-lamination-machine-india/index.html and solvent-based-combi-lamination-machine-150-mpm/index.html share 54% of their text",
+    "solvent-based-and-solventless-combi-lamination-machine-india/index.html and solventless-combi-lamination-machine-india/index.html share 54% of their text",
+    "automatic-registered-lamination-machine-india/index.html and high-speed-registered-lamination-machine-india/index.html share 53% of their text",
+    "automatic-registered-lamination-machine-india/index.html and industrial-registered-lamination-machine-manufacturer/index.html share 53% of their text",
+    "automatic-registered-lamination-machine-india/index.html and mohindra-registered-lamination-machine-india/index.html share 53% of their text",
+    "high-speed-combi-lamination-machine-450-mpm/index.html and mohindra-combi-lamination-machine-india/index.html share 53% of their text",
+    "high-speed-combi-lamination-machine-450-mpm/index.html and solvent-based-and-solventless-combi-lamination-machine-india/index.html share 53% of their text",
+    "high-speed-combi-lamination-machine-450-mpm/index.html and solventless-combi-lamination-machine-india/index.html share 53% of their text",
+    "high-speed-registered-lamination-machine-india/index.html and industrial-registered-lamination-machine-manufacturer/index.html share 53% of their text",
+    "industrial-registered-lamination-machine-manufacturer/index.html and mohindra-registered-lamination-machine-india/index.html share 53% of their text",
+    "mohindra-combi-lamination-machine-india/index.html and solvent-based-combi-lamination-machine-150-mpm/index.html share 53% of their text",
+    "solvent-based-combi-lamination-machine-150-mpm/index.html and solventless-combi-lamination-machine-india/index.html share 53% of their text",
+    "compact-eco-solventless-lamination-machine-250-mpm/index.html and mohindra-eco-solventless-lamination-machine-250-mpm/index.html share 52% of their text",
+    "high-speed-combi-lamination-machine-450-mpm/index.html and solvent-based-combi-lamination-machine-150-mpm/index.html share 52% of their text",
+    "automatic-eco-solventless-lamination-machine-250-mpm/index.html and compact-eco-solventless-lamination-machine-250-mpm/index.html share 51% of their text",
+    "automatic-eco-solventless-lamination-machine-250-mpm/index.html and mohindra-eco-solventless-lamination-machine-250-mpm/index.html share 51% of their text",
+    "compact-eco-solventless-lamination-machine-250-mpm/index.html and eco-solvent-free-lamination-machine-india/index.html share 51% of their text",
+    "eco-solvent-free-lamination-machine-india/index.html and mohindra-eco-solventless-lamination-machine-250-mpm/index.html share 50% of their text"
+  ],
+  "info": {
+    "mostSimilar": [
+      {
+        "a": "high-speed-registered-lamination-machine-india/index.html",
+        "b": "mohindra-registered-lamination-machine-india/index.html",
+        "same": 54
+      },
+      {
+        "a": "mohindra-combi-lamination-machine-india/index.html",
+        "b": "solvent-based-and-solventless-combi-lamination-machine-india/index.html",
+        "same": 54
+      },
+      {
+        "a": "mohindra-combi-lamination-machine-india/index.html",
+        "b": "solventless-combi-lamination-machine-india/index.html",
+        "same": 54
+      },
+      {
+        "a": "solvent-based-and-solventless-combi-lamination-machine-india/index.html",
+        "b": "solvent-based-combi-lamination-machine-150-mpm/index.html",
+        "same": 54
+      },
+      {
+        "a": "solvent-based-and-solventless-combi-lamination-machine-india/index.html",
+        "b": "solventless-combi-lamination-machine-india/index.html",
+        "same": 54
+      },
+      {
+        "a": "automatic-registered-lamination-machine-india/index.html",
+        "b": "high-speed-registered-lamination-machine-india/index.html",
+        "same": 53
+      },
+      {
+        "a": "automatic-registered-lamination-machine-india/index.html",
+        "b": "industrial-registered-lamination-machine-manufacturer/index.html",
+        "same": 53
+      },
+      {
+        "a": "automatic-registered-lamination-machine-india/index.html",
+        "b": "mohindra-registered-lamination-machine-india/index.html",
+        "same": 53
+      },
+      {
+        "a": "high-speed-combi-lamination-machine-450-mpm/index.html",
+        "b": "mohindra-combi-lamination-machine-india/index.html",
+        "same": 53
+      },
+      {
+        "a": "high-speed-combi-lamination-machine-450-mpm/index.html",
+        "b": "solvent-based-and-solventless-combi-lamination-machine-india/index.html",
+        "same": 53
+      }
+    ]
+  }
+}

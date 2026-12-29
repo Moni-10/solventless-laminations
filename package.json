@@ -1,0 +1,43 @@
+{
+  "name": "solventless-lamination-machines",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "next": "^16.5.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "cheerio": "^1.2.0",
+    "fast-xml-parser": "^5.12.2",
+    "lightningcss": "^1.33.0",
+    "purgecss": "^9.1.0",
+    "sharp": "^0.35.6",
+    "subset-font": "^2.10.0",
+    "typescript": "^7.1.2",
+    "world-countries": "^5.1.0"
+  },
+  "scripts": {
+    "dev": "next dev",
+    "build": "node scripts/prebuild.mjs && next build && node scripts/postbuild.mjs && npm run sitemap:generate && npm run robots:generate && npm run seo:validate",
+    "preview": "node scripts/preview.mjs",
+    "typecheck": "tsc --noEmit",
+    "sitemap:generate": "node scripts/generate-sitemap.mjs",
+    "robots:generate": "node scripts/generate-robots.mjs",
+    "seo:validate": "node scripts/seo-audit.mjs",
+    "seo:sitemap": "node scripts/validate-sitemap.mjs",
+    "seo:links": "node scripts/check-broken-links.mjs",
+    "seo:metadata": "node scripts/validate-metadata.mjs",
+    "seo:canonical": "node scripts/validate-canonical.mjs",
+    "seo:schema": "node scripts/validate-schema.mjs",
+    "seo:hreflang": "node scripts/validate-hreflang.mjs",
+    "seo:assets": "node scripts/check-missing-assets.mjs",
+    "seo:pages": "node scripts/check-missing-pages.mjs",
+    "seo:duplicates": "node scripts/check-duplicate-content.mjs",
+    "currency:update": "node scripts/update-exchange-rates.mjs"
+  }
+}

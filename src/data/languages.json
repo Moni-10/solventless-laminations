@@ -1,0 +1,62 @@
+[
+  {
+    "code": "en",
+    "name": "English",
+    "dir": "ltr",
+    "published": true
+  },
+  {
+    "code": "hi",
+    "name": "हिन्दी",
+    "dir": "ltr",
+    "published": false
+  },
+  {
+    "code": "ar",
+    "name": "العربية",
+    "dir": "rtl",
+    "published": false
+  },
+  {
+    "code": "fr",
+    "name": "Français",
+    "dir": "ltr",
+    "published": false
+  },
+  {
+    "code": "es",
+    "name": "Español",
+    "dir": "ltr",
+    "published": false
+  },
+  {
+    "code": "ru",
+    "name": "Русский",
+    "dir": "ltr",
+    "published": false
+  },
+  {
+    "code": "pt",
+    "name": "Português",
+    "dir": "ltr",
+    "published": false
+  },
+  {
+    "code": "de",
+    "name": "Deutsch",
+    "dir": "ltr",
+    "published": false
+  },
+  {
+    "code": "tr",
+    "name": "Türkçe",
+    "dir": "ltr",
+    "published": false
+  },
+  {
+    "code": "id",
+    "name": "Bahasa Indonesia",
+    "dir": "ltr",
+    "published": false
+  }
+]

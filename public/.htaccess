@@ -1,0 +1,102 @@
+# Apache rules for GoDaddy cPanel (Linux hosting). This file starts with a dot: switch on "Show Hidden Files" in File Manager.
+Options -Indexes -MultiViews
+DirectoryIndex index.html index.php
+ErrorDocument 404 /404.html
+AddDefaultCharset UTF-8
+
+RewriteEngine On
+
+# ===== ONE ADDRESS: https://www.solventlesslaminationmachines.com =====
+RewriteCond %{HTTP_HOST} ^solventlesslaminationmachines\.com$ [NC]
+RewriteRule ^(.*)$ https://www.solventlesslaminationmachines.com/$1 [R=301,L]
+RewriteCond %{HTTP_HOST} ^www\.solventlesslaminationmachines\.com$ [NC]
+RewriteCond %{HTTPS} !=on
+RewriteCond %{HTTP:X-Forwarded-Proto} !=https
+RewriteRule ^(.*)$ https://www.solventlesslaminationmachines.com/$1 [R=301,L]
+
+# /index.html  ->  /
+RewriteCond %{THE_REQUEST} \s/index\.html[\s?]
+RewriteRule ^index\.html$ / [R=301,L]
+
+# ===== PHOTOS AND VIDEOS: other websites may not show them from this server =====
+# Search engines, social apps, our own websites and visitors without a referer are let through.
+RewriteCond %{HTTP_REFERER} !^$
+RewriteCond %{HTTP_REFERER} ^https?:// [NC]
+RewriteCond %{HTTP_REFERER} !^https?://([a-z0-9-]+\.)*(solventlesslaminationmachines|mohindraroto|mmwmachine)\.com([:/]|$) [NC]
+RewriteCond %{HTTP_REFERER} !^https?://([a-z0-9-]+\.)*(google|googleusercontent|bing|msn|yahoo|duckduckgo|yandex|baidu|ecosia|facebook|instagram|whatsapp|linkedin|pinterest|twitter|x|t|youtube|telegram)\.[a-z.]{2,6}([:/]|$) [NC]
+RewriteRule \.(webp|avif|png|jpe?g|gif|mp4)$ - [F,NC,L]
+
+# ===== BLOG (articles come from the blog panel) =====
+RewriteRule ^blog\.html$ /blog/ [R=301,L]
+RewriteRule ^blog-[a-z0-9-]+\.html$ /blog/ [R=301,L]
+RewriteRule ^blog$ /blog/ [R=301,L]
+RewriteRule ^blog/$ blogs.php [L,QSA]
+RewriteRule ^blog/([a-z0-9-]+)$ /blog/$1/ [R=301,L]
+RewriteRule ^blog/([a-z0-9-]+)/$ blog.php?slug=$1 [L,QSA]
+RewriteRule ^sitemap-blogs\.xml$ blog-sitemap.php [L]
+
+# ===== PAGES: /about/ is the one address (the file is about/index.html) =====
+# /about.html  ->  /about/
+RewriteCond %{DOCUMENT_ROOT}/$1/index.html -f
+RewriteRule ^([a-z0-9-]+)\.html$ /$1/ [R=301,L]
+# /about  ->  /about/
+RewriteCond %{DOCUMENT_ROOT}/$1/index.html -f
+RewriteRule ^([a-z0-9-]+)$ /$1/ [R=301,L]
+# /about/index.html  ->  /about/
+RewriteCond %{THE_REQUEST} \s/[a-z0-9-]+/index\.html[\s?]
+RewriteRule ^([a-z0-9-]+)/index\.html$ /$1/ [R=301,L]
+
+# ===== PRIVATE FILES =====
+# sendmail-log.txt holds customers' names, phones and e-mails (written by enquiry.php)
+<FilesMatch "(^\.|^sendmail-log|\.(env|log|sql|bak|zip|tar|gz|md|map|ts|tsx|lock)$)">
+  Require all denied
+</FilesMatch>
+
+# ===== FILE TYPES, COMPRESSION, CACHE =====
+<IfModule mod_mime.c>
+  AddType image/webp .webp
+  AddType image/avif .avif
+  AddType image/svg+xml .svg
+  AddType font/woff2 .woff2
+  AddType video/mp4 .mp4
+  AddType text/javascript .js .mjs
+</IfModule>
+# The enquiry form answers before it sends the mail; compression would hold that answer back
+<IfModule mod_setenvif.c>
+  SetEnvIf Request_URI "^/enquiry\.php$" no-gzip no-brotli
+</IfModule>
+<IfModule mod_brotli.c>
+  AddOutputFilterByType BROTLI_COMPRESS text/html text/css text/javascript application/javascript application/json application/xml text/xml image/svg+xml
+</IfModule>
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/css text/javascript application/javascript application/json application/xml text/xml image/svg+xml
+</IfModule>
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresByType text/html "access plus 0 seconds"
+  ExpiresByType text/css "access plus 1 month"
+  ExpiresByType text/javascript "access plus 1 month"
+  ExpiresByType application/javascript "access plus 1 month"
+  ExpiresByType image/webp "access plus 6 months"
+  ExpiresByType image/png "access plus 6 months"
+  ExpiresByType image/svg+xml "access plus 6 months"
+  ExpiresByType video/mp4 "access plus 6 months"
+  ExpiresByType font/woff2 "access plus 1 year"
+</IfModule>
+
+# ===== SECURITY =====
+<IfModule mod_headers.c>
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+  Header always set X-Frame-Options "SAMEORIGIN"
+  Header always set Permissions-Policy "camera=(), microphone=(), geolocation=()"
+  Header always set Content-Security-Policy "default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://www.youtube.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; font-src 'self' data:; media-src 'self'; connect-src 'self' https://get.geojs.io https://api.country.is https://cdn.jsdelivr.net https://latest.currency-api.pages.dev https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com; frame-src https://www.youtube.com https://www.youtube-nocookie.com https://www.google.com https://maps.google.com; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'self'"
+  # Take away the # below only after https works on the live website. Browsers then refuse http for a year.
+  # Header always set Strict-Transport-Security "max-age=31536000"
+</IfModule>
+<IfModule mod_rewrite.c>
+  RewriteRule ^_next/static/ - [E=NEXTFILE:1]
+</IfModule>
+<IfModule mod_headers.c>
+  Header set Cache-Control "public, max-age=31536000, immutable" env=NEXTFILE
+</IfModule>

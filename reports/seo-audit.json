@@ -1,0 +1,214 @@
+{
+  "date": "2026-12-29T10:14:57.699Z",
+  "site": "https://www.solventlesslaminationmachines.com",
+  "scope": "Local check of the out folder. Nothing here was tested on the live website.",
+  "totalPages": 36,
+  "indexablePages": 34,
+  "sitemapUrls": 34,
+  "criticalErrors": 0,
+  "warnings": 24,
+  "checks": {
+    "missingPages": {
+      "errors": [],
+      "warnings": [],
+      "info": {
+        "pages": 36,
+        "exported": 36,
+        "indexable": 34
+      }
+    },
+    "metadata": {
+      "errors": [],
+      "warnings": [
+        "products/index.html: title has 69 characters"
+      ],
+      "info": {}
+    },
+    "canonicals": {
+      "errors": [],
+      "warnings": [],
+      "info": {}
+    },
+    "hreflang": {
+      "errors": [],
+      "warnings": [],
+      "info": {
+        "publishedLanguages": [
+          "en"
+        ],
+        "pagesWithHreflang": 0
+      }
+    },
+    "schema": {
+      "errors": [],
+      "warnings": [],
+      "info": {
+        "productsWithoutPrice": [
+          "automatic-combi-lamination-machine-manufacturer/index.html",
+          "automatic-eco-solventless-lamination-machine-250-mpm/index.html",
+          "automatic-free-solventless-lamination-machine-india/index.html",
+          "automatic-registered-lamination-machine-india/index.html",
+          "automatic-solventless-lamination-machine-450-mpm/index.html",
+          "compact-eco-solventless-lamination-machine-250-mpm/index.html",
+          "eco-solvent-free-lamination-machine-india/index.html",
+          "gutkha-paper-lamination-machine-manufacturer/index.html",
+          "high-speed-combi-lamination-machine-450-mpm/index.html",
+          "high-speed-registered-lamination-machine-india/index.html",
+          "industrial-registered-lamination-machine-manufacturer/index.html",
+          "mohindra-combi-lamination-machine-india/index.html",
+          "mohindra-eco-solventless-lamination-machine-250-mpm/index.html",
+          "mohindra-registered-lamination-machine-india/index.html",
+          "mohindra-solvent-free-lamination-machine-india/index.html",
+          "mohindra-solventless-lamination-machine-450-mpm/index.html",
+          "pan-masala-paper-lamination-machine-manufacturer/index.html",
+          "solvent-based-and-solventless-combi-lamination-machine-india/index.html",
+          "solvent-based-combi-lamination-machine-150-mpm/index.html",
+          "solvent-free-lamination-machine/index.html",
+          "solvent-free-lamination-machine-india/index.html",
+          "solventless-combi-lamination-machine-india/index.html"
+        ],
+        "types": {
+          "AboutPage": 1,
+          "Organization": 34,
+          "BreadcrumbList": 33,
+          "WebSite": 34,
+          "WebPage": 31,
+          "Product": 26,
+          "ContactPage": 1,
+          "ItemList": 2,
+          "CollectionPage": 1
+        },
+        "note": "Valid structure only. Google shows Product rich results only with a price, review or rating, so quotation-only machines are not eligible."
+      }
+    },
+    "links": {
+      "errors": [],
+      "warnings": [],
+      "info": {
+        "linksChecked": 2596
+      }
+    },
+    "assets": {
+      "errors": [],
+      "warnings": [
+        "missing file /img/icon-blockquote.svg (used by css/custom.css) - template style for blockquotes, not used on any page",
+        "missing file /img/hero-banner.webp (used by css/custom.css, css/site.css) - template style .lam-hero, not used on any page"
+      ],
+      "info": {
+        "filesChecked": 363
+      }
+    },
+    "sitemap": {
+      "errors": [],
+      "warnings": [],
+      "info": {
+        "totalPageUrls": 34,
+        "sitemaps": {
+          "sitemap-pages.xml": 8,
+          "sitemap-main-products.xml": 4,
+          "sitemap-category-products.xml": 1,
+          "sitemap-sub-products.xml": 21,
+          "sitemap-images.xml": 30,
+          "sitemap-blogs.xml": "live from the blog panel (PHP), test on the server"
+        }
+      }
+    },
+    "duplicates": {
+      "errors": [],
+      "warnings": [
+        "high-speed-registered-lamination-machine-india/index.html and mohindra-registered-lamination-machine-india/index.html share 54% of their text",
+        "mohindra-combi-lamination-machine-india/index.html and solvent-based-and-solventless-combi-lamination-machine-india/index.html share 54% of their text",
+        "mohindra-combi-lamination-machine-india/index.html and solventless-combi-lamination-machine-india/index.html share 54% of their text",
+        "solvent-based-and-solventless-combi-lamination-machine-india/index.html and solvent-based-combi-lamination-machine-150-mpm/index.html share 54% of their text",
+        "solvent-based-and-solventless-combi-lamination-machine-india/index.html and solventless-combi-lamination-machine-india/index.html share 54% of their text",
+        "automatic-registered-lamination-machine-india/index.html and high-speed-registered-lamination-machine-india/index.html share 53% of their text",
+        "automatic-registered-lamination-machine-india/index.html and industrial-registered-lamination-machine-manufacturer/index.html share 53% of their text",
+        "automatic-registered-lamination-machine-india/index.html and mohindra-registered-lamination-machine-india/index.html share 53% of their text",
+        "high-speed-combi-lamination-machine-450-mpm/index.html and mohindra-combi-lamination-machine-india/index.html share 53% of their text",
+        "high-speed-combi-lamination-machine-450-mpm/index.html and solvent-based-and-solventless-combi-lamination-machine-india/index.html share 53% of their text",
+        "high-speed-combi-lamination-machine-450-mpm/index.html and solventless-combi-lamination-machine-india/index.html share 53% of their text",
+        "high-speed-registered-lamination-machine-india/index.html and industrial-registered-lamination-machine-manufacturer/index.html share 53% of their text",
+        "industrial-registered-lamination-machine-manufacturer/index.html and mohindra-registered-lamination-machine-india/index.html share 53% of their text",
+        "mohindra-combi-lamination-machine-india/index.html and solvent-based-combi-lamination-machine-150-mpm/index.html share 53% of their text",
+        "solvent-based-combi-lamination-machine-150-mpm/index.html and solventless-combi-lamination-machine-india/index.html share 53% of their text",
+        "compact-eco-solventless-lamination-machine-250-mpm/index.html and mohindra-eco-solventless-lamination-machine-250-mpm/index.html share 52% of their text",
+        "high-speed-combi-lamination-machine-450-mpm/index.html and solvent-based-combi-lamination-machine-150-mpm/index.html share 52% of their text",
+        "automatic-eco-solventless-lamination-machine-250-mpm/index.html and compact-eco-solventless-lamination-machine-250-mpm/index.html share 51% of their text",
+        "automatic-eco-solventless-lamination-machine-250-mpm/index.html and mohindra-eco-solventless-lamination-machine-250-mpm/index.html share 51% of their text",
+        "compact-eco-solventless-lamination-machine-250-mpm/index.html and eco-solvent-free-lamination-machine-india/index.html share 51% of their text",
+        "eco-solvent-free-lamination-machine-india/index.html and mohindra-eco-solventless-lamination-machine-250-mpm/index.html share 50% of their text"
+      ],
+      "info": {
+        "mostSimilar": [
+          {
+            "a": "high-speed-registered-lamination-machine-india/index.html",
+            "b": "mohindra-registered-lamination-machine-india/index.html",
+            "same": 54
+          },
+          {
+            "a": "mohindra-combi-lamination-machine-india/index.html",
+            "b": "solvent-based-and-solventless-combi-lamination-machine-india/index.html",
+            "same": 54
+          },
+          {
+            "a": "mohindra-combi-lamination-machine-india/index.html",
+            "b": "solventless-combi-lamination-machine-india/index.html",
+            "same": 54
+          },
+          {
+            "a": "solvent-based-and-solventless-combi-lamination-machine-india/index.html",
+            "b": "solvent-based-combi-lamination-machine-150-mpm/index.html",
+            "same": 54
+          },
+          {
+            "a": "solvent-based-and-solventless-combi-lamination-machine-india/index.html",
+            "b": "solventless-combi-lamination-machine-india/index.html",
+            "same": 54
+          },
+          {
+            "a": "automatic-registered-lamination-machine-india/index.html",
+            "b": "high-speed-registered-lamination-machine-india/index.html",
+            "same": 53
+          },
+          {
+            "a": "automatic-registered-lamination-machine-india/index.html",
+            "b": "industrial-registered-lamination-machine-manufacturer/index.html",
+            "same": 53
+          },
+          {
+            "a": "automatic-registered-lamination-machine-india/index.html",
+            "b": "mohindra-registered-lamination-machine-india/index.html",
+            "same": 53
+          },
+          {
+            "a": "high-speed-combi-lamination-machine-450-mpm/index.html",
+            "b": "mohindra-combi-lamination-machine-india/index.html",
+            "same": 53
+          },
+          {
+            "a": "high-speed-combi-lamination-machine-450-mpm/index.html",
+            "b": "solvent-based-and-solventless-combi-lamination-machine-india/index.html",
+            "same": 53
+          }
+        ]
+      }
+    },
+    "data": {
+      "errors": [],
+      "warnings": [],
+      "info": {
+        "countries": 195,
+        "currencies": 144,
+        "rateDate": "2026-12-27"
+      }
+    }
+  },
+  "pendingOnLiveServer": [
+    "HTTPS certificate and redirects (http to https, without www to www)",
+    "Real 404 status for unknown addresses",
+    "sitemap-blogs.xml and /blog/ on the server (PHP; the domain must be added in the blog panel)",
+    "Enquiry form e-mail delivery",
+    "Sitemap submission in Google Search Console and Bing",
+    "Google Rich Results Test, PageSpeed Insights and indexing"
+  ]
+}

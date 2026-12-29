@@ -1,0 +1,351 @@
+{
+  "index": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.solventlesslaminationmachines.com/#organization",
+      "name": "Mohindra Mechanical Works",
+      "url": "https://www.solventlesslaminationmachines.com/",
+      "description": "Mohindra Mechanical Works is a manufacturer, supplier and exporter of Solventless Lamination Machines, ECO Solventless Lamination Machines, Registered Lamination Machines and Combi Lamination Machines in India.",
+      "telephone": "+91 9988440777",
+      "email": "info@mohindraroto.com",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "New Delhi",
+        "addressCountry": "IN"
+      },
+      "sameAs": [
+        "https://www.facebook.com/mohindramechanicalworksdelhi/",
+        "https://www.youtube.com/@mohindramechanicalworks",
+        "https://www.instagram.com/mohindramechanical/"
+      ],
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "+91 9988440777",
+        "email": "info@mohindraroto.com",
+        "contactType": "sales",
+        "availableLanguage": [
+          "English",
+          "Hindi"
+        ],
+        "hoursAvailable": {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "https://schema.org/Monday",
+            "https://schema.org/Tuesday",
+            "https://schema.org/Wednesday",
+            "https://schema.org/Thursday",
+            "https://schema.org/Friday",
+            "https://schema.org/Saturday"
+          ],
+          "opens": "09:00",
+          "closes": "18:00"
+        }
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.solventlesslaminationmachines.com/#website",
+      "url": "https://www.solventlesslaminationmachines.com/",
+      "name": "Mohindra Mechanical Works",
+      "alternateName": "Solventless Lamination Machines",
+      "publisher": {
+        "@id": "https://www.solventlesslaminationmachines.com/#organization"
+      },
+      "inLanguage": "en-IN"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.solventlesslaminationmachines.com/#webpage",
+      "url": "https://www.solventlesslaminationmachines.com/",
+      "name": "Solventless Lamination Machine Manufacturer in India",
+      "description": "Explore Solventless, ECO Solventless, Registered and Combi Lamination Machines manufactured by Mohindra Mechanical Works in India.",
+      "isPartOf": {
+        "@id": "https://www.solventlesslaminationmachines.com/#website"
+      },
+      "about": {
+        "@id": "https://www.solventlesslaminationmachines.com/#organization"
+      },
+      "mainEntity": {
+        "@id": "https://www.solventlesslaminationmachines.com/#machine-categories"
+      },
+      "keywords": [
+        "Solventless Lamination Machine",
+        "Solventless Lamination Machine Manufacturer",
+        "ECO Solventless Lamination Machine",
+        "Registered Lamination Machine",
+        "Combi Lamination Machine",
+        "Solventless Lamination Machine Manufacturer in India",
+        "Solvent Free Lamination Machine",
+        "Industrial Lamination Machine"
+      ],
+      "inLanguage": "en-IN"
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://www.solventlesslaminationmachines.com/#machine-categories",
+      "name": "Lamination Machine Categories",
+      "numberOfItems": 4,
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Solventless Lamination Machine",
+          "url": "https://www.solventlesslaminationmachines.com/solventless-lamination-machine/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "ECO Solventless Lamination Machine",
+          "url": "https://www.solventlesslaminationmachines.com/eco-solventless-lamination-machine/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Registered Lamination Machine",
+          "url": "https://www.solventlesslaminationmachines.com/registered-lamination-machine-manufacturer/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "Combi Lamination Machine",
+          "url": "https://www.solventlesslaminationmachines.com/combi-lamination-machine-manufacturer/"
+        }
+      ]
+    }
+  ],
+  "about": [
+    {
+      "@type": "AboutPage",
+      "@id": "https://www.solventlesslaminationmachines.com/about/#webpage",
+      "url": "https://www.solventlesslaminationmachines.com/about/",
+      "name": "About Mohindra Mechanical Works",
+      "description": "Learn about Mohindra Mechanical Works, a manufacturer of Solventless, ECO Solventless, Registered and Combi Lamination Machines in India.",
+      "isPartOf": {
+        "@id": "https://www.solventlesslaminationmachines.com/#website"
+      },
+      "mainEntity": {
+        "@id": "https://www.solventlesslaminationmachines.com/#organization"
+      },
+      "breadcrumb": {
+        "@id": "https://www.solventlesslaminationmachines.com/about/#breadcrumb"
+      },
+      "inLanguage": "en-IN"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://www.solventlesslaminationmachines.com/#organization",
+      "name": "Mohindra Mechanical Works",
+      "url": "https://www.solventlesslaminationmachines.com/",
+      "description": "Manufacturer of Solventless, ECO Solventless, Registered and Combi Lamination Machines in India.",
+      "telephone": "+91 9988440777",
+      "email": "info@mohindraroto.com",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "New Delhi",
+        "addressCountry": "IN"
+      },
+      "sameAs": [
+        "https://www.facebook.com/mohindramechanicalworksdelhi/",
+        "https://www.youtube.com/@mohindramechanicalworks",
+        "https://www.instagram.com/mohindramechanical/"
+      ],
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "sales",
+        "telephone": "+91 9988440777",
+        "email": "info@mohindraroto.com",
+        "hoursAvailable": {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday"
+          ],
+          "opens": "09:00",
+          "closes": "18:00"
+        }
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.solventlesslaminationmachines.com/about/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.solventlesslaminationmachines.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "About Us",
+          "item": "https://www.solventlesslaminationmachines.com/about/"
+        }
+      ]
+    }
+  ],
+  "products": [
+    {
+      "@type": "CollectionPage",
+      "@id": "https://www.solventlesslaminationmachines.com/products/#webpage",
+      "url": "https://www.solventlesslaminationmachines.com/products/",
+      "name": "Industrial Lamination Machines",
+      "description": "Explore Solventless, ECO Solventless, Registered and Combi Lamination Machines manufactured by Mohindra Mechanical Works in India.",
+      "isPartOf": {
+        "@id": "https://www.solventlesslaminationmachines.com/#website"
+      },
+      "publisher": {
+        "@id": "https://www.solventlesslaminationmachines.com/#organization"
+      },
+      "mainEntity": {
+        "@id": "https://www.solventlesslaminationmachines.com/products/#machine-list"
+      },
+      "breadcrumb": {
+        "@id": "https://www.solventlesslaminationmachines.com/products/#breadcrumb"
+      },
+      "keywords": [
+        "Lamination Machine",
+        "Industrial Lamination Machine",
+        "Solventless Lamination Machine",
+        "ECO Solventless Lamination Machine",
+        "Registered Lamination Machine",
+        "Combi Lamination Machine",
+        "Solvent Free Lamination Machine",
+        "Lamination Machine Manufacturer in India"
+      ],
+      "inLanguage": "en-IN"
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://www.solventlesslaminationmachines.com/products/#machine-list",
+      "name": "Lamination Machine Categories",
+      "numberOfItems": 4,
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Solventless Lamination Machine",
+          "url": "https://www.solventlesslaminationmachines.com/solventless-lamination-machine/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "ECO Solventless Lamination Machine",
+          "url": "https://www.solventlesslaminationmachines.com/eco-solventless-lamination-machine/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Registered Lamination Machine",
+          "url": "https://www.solventlesslaminationmachines.com/registered-lamination-machine-manufacturer/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "Combi Lamination Machine",
+          "url": "https://www.solventlesslaminationmachines.com/combi-lamination-machine-manufacturer/"
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.solventlesslaminationmachines.com/products/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.solventlesslaminationmachines.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Products",
+          "item": "https://www.solventlesslaminationmachines.com/products/"
+        }
+      ]
+    }
+  ],
+  "contact": [
+    {
+      "@type": "ContactPage",
+      "@id": "https://www.solventlesslaminationmachines.com/contact/#webpage",
+      "url": "https://www.solventlesslaminationmachines.com/contact/",
+      "name": "Contact Mohindra Mechanical Works",
+      "description": "Contact Mohindra Mechanical Works for Solventless, ECO Solventless, Registered and Combi Lamination Machine enquiries and quotations.",
+      "isPartOf": {
+        "@id": "https://www.solventlesslaminationmachines.com/#website"
+      },
+      "mainEntity": {
+        "@id": "https://www.solventlesslaminationmachines.com/#organization"
+      },
+      "breadcrumb": {
+        "@id": "https://www.solventlesslaminationmachines.com/contact/#breadcrumb"
+      },
+      "inLanguage": "en-IN"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://www.solventlesslaminationmachines.com/#organization",
+      "name": "Mohindra Mechanical Works",
+      "url": "https://www.solventlesslaminationmachines.com/",
+      "telephone": "+91 9988440777",
+      "email": "info@mohindraroto.com",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "New Delhi",
+        "addressCountry": "IN"
+      },
+      "sameAs": [
+        "https://www.facebook.com/mohindramechanicalworksdelhi/",
+        "https://www.youtube.com/@mohindramechanicalworks",
+        "https://www.instagram.com/mohindramechanical/"
+      ],
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "sales",
+        "telephone": "+91 9988440777",
+        "email": "info@mohindraroto.com",
+        "availableLanguage": [
+          "English",
+          "Hindi"
+        ],
+        "hoursAvailable": {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday"
+          ],
+          "opens": "09:00",
+          "closes": "18:00"
+        }
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.solventlesslaminationmachines.com/contact/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.solventlesslaminationmachines.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Contact Us",
+          "item": "https://www.solventlesslaminationmachines.com/contact/"
+        }
+      ]
+    }
+  ]
+}

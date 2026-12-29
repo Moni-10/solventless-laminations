@@ -1,0 +1,62 @@
+[
+  {
+    "language": "English",
+    "code": "en",
+    "publishedPages": 36,
+    "of": 36
+  },
+  {
+    "language": "हिन्दी",
+    "code": "hi",
+    "publishedPages": 0,
+    "of": 36
+  },
+  {
+    "language": "العربية",
+    "code": "ar",
+    "publishedPages": 0,
+    "of": 36
+  },
+  {
+    "language": "Français",
+    "code": "fr",
+    "publishedPages": 0,
+    "of": 36
+  },
+  {
+    "language": "Español",
+    "code": "es",
+    "publishedPages": 0,
+    "of": 36
+  },
+  {
+    "language": "Русский",
+    "code": "ru",
+    "publishedPages": 0,
+    "of": 36
+  },
+  {
+    "language": "Português",
+    "code": "pt",
+    "publishedPages": 0,
+    "of": 36
+  },
+  {
+    "language": "Deutsch",
+    "code": "de",
+    "publishedPages": 0,
+    "of": 36
+  },
+  {
+    "language": "Türkçe",
+    "code": "tr",
+    "publishedPages": 0,
+    "of": 36
+  },
+  {
+    "language": "Bahasa Indonesia",
+    "code": "id",
+    "publishedPages": 0,
+    "of": 36
+  }
+]
